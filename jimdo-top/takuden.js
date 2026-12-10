@@ -166,6 +166,10 @@
         <li class="tk-m"><a href="${BASE}/photos/evfes-course.jpg" data-cap="日本EVフェスティバル2026（横浜・日本大通り）｜会場の電気カート"><img loading="lazy" decoding="async" src="${BASE}/photos/evfes-course.jpg" alt="日本EVフェスティバル2026（横浜・日本大通り）｜会場の電気カート" width="1600" height="1201"><span>日本EVフェスティバル2026（横浜・日本大通り）｜会場の電気カート</span></a></li>
         <li class="tk-m"><a href="${BASE}/photos/evfes-night.jpg" data-cap="日本EVフェスティバル2026｜夕暮れの神奈川県庁前の展示"><img loading="lazy" decoding="async" src="${BASE}/photos/evfes-night.jpg" alt="日本EVフェスティバル2026｜夕暮れの神奈川県庁前の展示" width="1600" height="1201"><span>日本EVフェスティバル2026｜夕暮れの神奈川県庁前の展示</span></a></li>
         <li class="tk-m"><a href="${BASE}/photos/tester.jpg" data-cap="三和電気計器様のデジタルマルチメータで電圧を測定（2026年11月）"><img loading="lazy" decoding="async" src="${BASE}/photos/tester.jpg" alt="三和電気計器様のデジタルマルチメータで電圧を測定（2026年11月）" width="1477" height="1108"><span>三和電気計器様のデジタルマルチメータで電圧を測定（2026年11月）</span></a></li>
+        <li class="tk-m"><a href="${BASE}/photos/daily-harness.jpg" data-cap="部室での作業｜高電圧ケーブルの配線（2026年12月）"><img loading="lazy" decoding="async" src="${BASE}/photos/daily-harness.jpg" alt="部室での作業｜高電圧ケーブルの配線（2026年12月）" width="1600" height="1200"><span>部室での作業｜高電圧ケーブルの配線（2026年12月）</span></a></li>
+        <li class="tk-m"><a href="${BASE}/photos/daily-team.jpg" data-cap="部室にて｜製作中の車体と部員（2026年12月）"><img loading="lazy" decoding="async" src="${BASE}/photos/daily-team.jpg" alt="部室にて｜製作中の車体と部員（2026年12月）" width="1600" height="1200"><span>部室にて｜製作中の車体と部員（2026年12月）</span></a></li>
+        <li class="tk-m"><a href="${BASE}/photos/daily-frame1.jpg" data-cap="部室での作業｜車体フレームの組み立て（2026年12月）"><img loading="lazy" decoding="async" src="${BASE}/photos/daily-frame1.jpg" alt="部室での作業｜車体フレームの組み立て（2026年12月）" width="1600" height="1200"><span>部室での作業｜車体フレームの組み立て（2026年12月）</span></a></li>
+        <li class="tk-m"><a href="${BASE}/photos/daily-soldering.jpg" data-cap="新人教育｜はんだ付けの練習（2026年6月）"><img loading="lazy" decoding="async" src="${BASE}/photos/daily-soldering.jpg" alt="新人教育｜はんだ付けの練習（2026年6月）" width="1600" height="1200"><span>新人教育｜はんだ付けの練習（2026年6月）</span></a></li>
       </ul>
     </div>
     <dialog class="tk-lb" id="tk-lb" aria-label="写真の拡大表示">
@@ -466,11 +470,11 @@ html,body{overflow-x:hidden;max-width:100%;}
 #takuden-wrapper .tk-photos .tk-wrap{max-width:1240px;}
 #takuden-wrapper .tk-photos-head{text-align:center;}
 #takuden-wrapper .tk-photos-h{font-size:clamp(32px,5.5vw,64px)!important;margin:14px 0 clamp(32px,5vw,56px);}
-#takuden-wrapper .tk-mosaic{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(150px,17vw,230px);grid-template-areas:"b b w g" "b b w br" "e e r ex" "d d r t" "d d h h" "k k v n" "k k s s";gap:10px;}
+#takuden-wrapper .tk-mosaic{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(150px,17vw,230px);grid-template-areas:"b b w g" "b b w br" "e e r ex" "d d r t" "d d h h" "k k v n" "k k s s" "f f a q" "f f o o";gap:10px;}
 #takuden-wrapper .tk-m{position:relative;overflow:hidden;background:#e9ebee;margin:0;padding:0;}
 #takuden-wrapper .tk-m:nth-child(1){grid-area:b;}#takuden-wrapper .tk-m:nth-child(2){grid-area:w;}#takuden-wrapper .tk-m:nth-child(3){grid-area:e;}
 #takuden-wrapper .tk-m:nth-child(4){grid-area:g;}#takuden-wrapper .tk-m:nth-child(5){grid-area:h;}#takuden-wrapper .tk-m:nth-child(6){grid-area:r;}
-#takuden-wrapper .tk-m:nth-child(7){grid-area:br;}#takuden-wrapper .tk-m:nth-child(8){grid-area:ex;}#takuden-wrapper .tk-m:nth-child(9){grid-area:t;}#takuden-wrapper .tk-m:nth-child(10){grid-area:d;}#takuden-wrapper .tk-m:nth-child(10) img{object-position:85% 60%;}#takuden-wrapper .tk-m:nth-child(11){grid-area:k;}#takuden-wrapper .tk-m:nth-child(12){grid-area:v;}#takuden-wrapper .tk-m:nth-child(13){grid-area:n;}#takuden-wrapper .tk-m:nth-child(14){grid-area:s;}#takuden-wrapper .tk-m:nth-child(14) img{object-position:50% 45%;}
+#takuden-wrapper .tk-m:nth-child(7){grid-area:br;}#takuden-wrapper .tk-m:nth-child(8){grid-area:ex;}#takuden-wrapper .tk-m:nth-child(9){grid-area:t;}#takuden-wrapper .tk-m:nth-child(10){grid-area:d;}#takuden-wrapper .tk-m:nth-child(10) img{object-position:85% 60%;}#takuden-wrapper .tk-m:nth-child(11){grid-area:k;}#takuden-wrapper .tk-m:nth-child(12){grid-area:v;}#takuden-wrapper .tk-m:nth-child(13){grid-area:n;}#takuden-wrapper .tk-m:nth-child(14){grid-area:s;}#takuden-wrapper .tk-m:nth-child(14) img{object-position:50% 45%;}#takuden-wrapper .tk-m:nth-child(15){grid-area:f;}#takuden-wrapper .tk-m:nth-child(16){grid-area:a;}#takuden-wrapper .tk-m:nth-child(17){grid-area:q;}#takuden-wrapper .tk-m:nth-child(18){grid-area:o;}#takuden-wrapper .tk-m:nth-child(18) img{object-position:50% 40%;}
 #takuden-wrapper .tk-m a{display:block;width:100%;height:100%;cursor:zoom-in;}
 #takuden-wrapper .tk-m img{width:100%;height:100%;max-width:none;object-fit:cover;transition:transform .6s cubic-bezier(.16,1,.3,1);}
 #takuden-wrapper .tk-m span{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;font-size:13px;font-weight:700;line-height:1.5;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.72));opacity:0;transform:translateY(8px);transition:.35s;}
@@ -498,7 +502,7 @@ html,body{overflow-x:hidden;max-width:100%;}
   #takuden-wrapper .tk-top-media::after{background:linear-gradient(180deg,rgba(12,12,14,.4),var(--tk-black));}
   #takuden-wrapper .tk-count{grid-template-columns:1fr;padding-right:0;}
   #takuden-wrapper .tk-count-date{padding-bottom:0;}
-  #takuden-wrapper .tk-mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:42vw;grid-template-areas:"b b" "b b" "w g" "w br" "d d" "e e" "r ex" "r t" "h h" "k k" "v n" "s s";gap:6px;}
+  #takuden-wrapper .tk-mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:42vw;grid-template-areas:"b b" "b b" "w g" "w br" "d d" "e e" "r ex" "r t" "h h" "k k" "v n" "s s" "f f" "a q" "o o";gap:6px;}
   #takuden-wrapper .tk-m span{opacity:1;transform:none;font-size:11px;padding:22px 10px 8px;}
   #takuden-wrapper .tk-header:not(.tk-scrolled) .tk-nav.tk-open a{color:var(--tk-ink);}
 }
