@@ -123,7 +123,7 @@
       </div>
       <ol class="tk-news-list">
         <li class="tk-news-item tk-reveal"><time datetime="2026-12-06">2026.12.06</time><span class="tk-tag tk-tag-race">RACE</span><div><h4>ERK Cup 第4戦（栃木）L1クラス2位</h4><p>フェスティカサーキット栃木での32分間耐久レースに、チーム「WOODS Engineering」（#54）の一員として参加しました。ポールポジションからスタートし、L1クラス（リチウム60V以下）で2位に入りました。第4戦終了時点のシリーズポイントは同クラス3位です。</p></div></li>
-        <li class="tk-news-item tk-reveal"><time datetime="2026-11-21">2026.11.21</time><span class="tk-tag">EVENT</span><div><h4>日本EVフェスティバル2026に参加</h4><p>横浜・日本大通り（神奈川県庁前）で開かれた日本EVフェスティバル2026に参加し、電気自動車や電気カートの展示を見学しながら企業の方々と交流しました。</p></div></li>
+        <li class="tk-news-item tk-reveal"><time datetime="2026-11-21">2026.11.21</time><span class="tk-tag">EVENT</span><div><h4>日本EVフェスティバル2026に運営スタッフとして参加</h4><p>横浜・日本大通り（神奈川県庁前）で開かれた日本EVフェスティバル2026に、運営スタッフとして参加しました。会場では電気自動車や電気カートの展示に触れ、企業の方々とも交流しました。</p></div></li>
         <li class="tk-news-item tk-reveal"><time datetime="2026-11">2026.11</time><span class="tk-tag">TEAM</span><div><h4>新しい執行部が始動</h4><p>1年生の会長のもと、学生フォーミュラ日本大会2027への初参戦に向けた新しい体制で活動を始めました。</p></div></li>
         <li class="tk-news-item tk-reveal"><time datetime="2026-11-02">2026.10.31 – 11.02</time><span class="tk-tag">EVENT</span><div><h4>紅陵祭2026に出展しました</h4><p>文京キャンパスの教室企画で、3Dプリンタで作った遊星歯車キーホルダーの組み立て体験、自作ラジコンの操作体験、運転ゲーム、モーター試験の動画とパネル展示を行いました。ご来場ありがとうございました。</p></div></li>
         <li class="tk-news-item tk-reveal"><time datetime="2026-10-26">2026.10.26</time><span class="tk-tag tk-tag-tech">TECH</span><div><h4>モーターの無負荷回転試験に成功</h4><p>車両に使うモーターとインバータに高電圧をかけ、負荷をつながない状態での回転に成功しました。停止から放電までの手順も確認しています。</p></div></li>
