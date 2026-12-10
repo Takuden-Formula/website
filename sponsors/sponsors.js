@@ -22,6 +22,7 @@
     { name: "ダッソー・システムズ株式会社", what: "3D CAD「SOLIDWORKS」のライセンスをご支援いただいています。", url: "https://www.3ds.com/ja/", logo: "solidworks.png" },
     { name: "株式会社デンソー", what: "車両に使うモーター・インバータをご貸与いただき、技術的なご支援もいただいています。", url: "https://www.denso.com/jp/ja/", logo: "denso.png" },
     { name: "トヨタ自動車株式会社", what: "2027年大会に向けた電池モジュールをご貸与いただき、バッテリー安全講習会など技術的なご支援もいただいています。", url: "https://global.toyota/", logo: "toyota.png" },
+    { name: "Bender", what: "Bender社の絶縁監視装置 IR155-3204 をご提供いただきました。", url: "http://www.protrad.jp/", logo: "bender.png" },
     { name: "ワイズトレーディング株式会社", what: "3D CAD「NX」の体験の機会をいただいています。", url: "https://wise-staff.com/", logo: "wise.jpg" }
   ];
 

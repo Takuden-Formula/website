@@ -96,6 +96,7 @@
           <img loading="lazy" decoding="async" alt="スポンサーロゴ" src="https://takuden-formula.github.io/website/sponsors/logos/solidworks.png">
           <img loading="lazy" decoding="async" alt="スポンサーロゴ" src="https://takuden-formula.github.io/website/sponsors/logos/denso.png">
           <img loading="lazy" decoding="async" alt="スポンサーロゴ" src="https://takuden-formula.github.io/website/sponsors/logos/toyota.png">
+          <img loading="lazy" decoding="async" alt="スポンサーロゴ" src="https://takuden-formula.github.io/website/sponsors/logos/bender.png">
           <img loading="lazy" decoding="async" alt="スポンサーロゴ" src="https://takuden-formula.github.io/website/sponsors/logos/wise.jpg">
           <img loading="lazy" decoding="async" alt="スポンサーロゴ" src="https://takuden-formula.github.io/website/sponsors/logos/zone.jpg">
         </div>
@@ -106,6 +107,7 @@
           <img loading="lazy" decoding="async" alt="" src="https://takuden-formula.github.io/website/sponsors/logos/solidworks.png">
           <img loading="lazy" decoding="async" alt="" src="https://takuden-formula.github.io/website/sponsors/logos/denso.png">
           <img loading="lazy" decoding="async" alt="" src="https://takuden-formula.github.io/website/sponsors/logos/toyota.png">
+          <img loading="lazy" decoding="async" alt="" src="https://takuden-formula.github.io/website/sponsors/logos/bender.png">
           <img loading="lazy" decoding="async" alt="" src="https://takuden-formula.github.io/website/sponsors/logos/wise.jpg">
           <img loading="lazy" decoding="async" alt="" src="https://takuden-formula.github.io/website/sponsors/logos/zone.jpg">
         </div>
