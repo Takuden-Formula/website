@@ -51,12 +51,12 @@
     <div class="j-wrap j-hero-inner">
       <img class="j-hero-logo" src="${BASE}/brand/logo-white.png" alt="TAKUDEN FORMULA" width="1129" height="190">
       <p class="j-label">New Members Wanted</p>
-      <h1 class="j-hero-title">未来を、<br><em>その手で創れ。</em></h1>
+      <h1 class="j-hero-title">部員を<br><em>募集しています</em></h1>
       <p class="j-hero-sub">拓殖大学電気自動車同好会「TAKUDEN FORMULA」へようこそ。<br>電気で走るフォーミュラカーを、設計から自分たちの手でつくっています。</p>
       <ul class="j-facts">
         <li><b>水・金</b><span>活動日 4・5限</span></li>
         <li><b>0円</b><span>部費</span></li>
-        <li><b>365日</b><span>入部・見学受付</span></li>
+        <li><b>通年</b><span>入部・見学受付</span></li>
       </ul>
       <div class="j-hero-btns">
         <a href="#contact" class="j-btn j-btn-o">見学・入部を相談する</a>
@@ -70,7 +70,7 @@
     <div class="j-wrap">
       <div class="j-head j-reveal">
         <h2 class="j-label">What You Can Do</h2>
-        <h3 class="j-h2">興味のあることから、<br><span class="j-accent">はじめられる。</span></h3>
+        <h3 class="j-h2">担当の分野</h3>
         <p class="j-lead">1台のEVをつくるには、機械も電気も、伝える力も必要です。担当は話し合って決め、いくつかを掛け持つこともできます。</p>
       </div>
       <ol class="j-teams">
@@ -134,8 +134,8 @@
     <div class="j-wrap">
       <div class="j-head j-reveal">
         <h2 class="j-label">Contact &amp; Join</h2>
-        <h3 class="j-h2">君の挑戦を、<br><span class="j-accent">待っている。</span></h3>
-        <p class="j-lead">加入希望者は<b>365日いつでも募集中</b>。「迷っているけど話は聞いてみたい」「新歓情報だけ確認したい」という方も大歓迎です。まずは公式LINEの登録やSNSのフォローからどうぞ。</p>
+        <h3 class="j-h2">見学・入部の連絡先</h3>
+        <p class="j-lead">入部・見学は<b>一年中受け付けています</b>。「迷っているけど話は聞いてみたい」「新歓情報だけ確認したい」という方も大歓迎です。まずは公式LINEの登録やSNSのフォローからどうぞ。</p>
       </div>
       <div class="j-contact-actions j-reveal">
         <a class="j-btn j-btn-o j-btn-xl" href="https://lin.ee/PRW5jYj" target="_blank" rel="noopener">公式LINEで相談する</a>

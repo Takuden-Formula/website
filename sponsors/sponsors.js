@@ -48,13 +48,25 @@
       '<p class="s-lead">私たちの活動は、多くの企業・団体の皆様のご理解とご支援に支えられています。心より御礼申し上げます。<span class="s-note">（50音順）</span></p>' +
     '</div></section>' +
     '<section class="s-list"><div class="s-wrap"><ul class="s-grid">' + SPONSORS.map(card).join("") + '</ul></div></section>' +
-    '<section class="s-cta"><div class="s-wrap"><div class="s-cta-box s-reveal">' +
-      '<p class="s-label">Become a Sponsor</p>' +
-      '<h3 class="s-display s-cta-h">スポンサーを募集しています</h3>' +
-      '<p>学生フォーミュラ日本大会への出場に向けて、企業様・個人様からのご支援を募集しております。部品・材料・ソフトウェア・技術的なご助言など、形を問わずお気軽にご相談ください。</p>' +
-      '<ul class="s-merit"><li><b>車体へのロゴ掲出</b>大会出場車両へのステッカー掲出（予定）</li><li><b>Web・SNSでのご紹介</b>当サイトのスポンサーページ・SNSでご紹介</li><li><b>活動報告書のお届け</b>活動の進捗を定期的にご報告</li></ul>' +
-      '<a class="s-btn" href="mailto:takushokudaidennkijidousha@gmail.com">メールで問い合わせる<span aria-hidden="true"> →</span></a>' +
-      '<p class="s-mail">takushokudaidennkijidousha@gmail.com</p>' +
+    '<section class="s-cta"><div class="s-wrap"><div class="s-cta-box">' +
+      '<h3 class="s-cta-h">スポンサー募集</h3>' +
+      '<p class="s-cta-text">学生フォーミュラ日本大会2027（EVクラス）への初参戦に向けて、車両を製作しています。部品や材料のご提供、加工、ソフトウェアのライセンス、技術的なご指導など、ご支援いただける企業様・個人の方を探しています。</p>' +
+      '<div class="s-cta-cols">' +
+        '<div><h4>これまでにいただいたご支援</h4><ul>' +
+          '<li>モーター・インバータ、電池モジュールのご貸与</li>' +
+          '<li>CAD・解析ソフトのライセンス</li>' +
+          '<li>絶縁抵抗計・絶縁監視装置などの計測機器</li>' +
+          '<li>冷却系・高電圧安全などの技術指導</li>' +
+        '</ul></div>' +
+        '<div><h4>ご支援いただいた皆様へ</h4><ul>' +
+          '<li>大会車両へのロゴステッカーの掲出（予定）</li>' +
+          '<li>本サイトのスポンサーページ・SNSでのご紹介</li>' +
+          '<li>活動報告書のお届け（<a href="https://takuden-formula.github.io/website/report/files/report-06.pdf" target="_blank" rel="noopener">第6回の見本</a>）</li>' +
+        '</ul></div>' +
+      '</div>' +
+      '<div class="s-contact"><p>ご相談は、下記のメールアドレスまでお願いいたします。</p>' +
+        '<p class="s-mail"><a href="mailto:takushokudaidennkijidousha@gmail.com">takushokudaidennkijidousha@gmail.com</a></p>' +
+        '<p class="s-sign">拓殖大学 電気自動車同好会</p></div>' +
     '</div></div></section></div>';
   }
 
@@ -87,19 +99,22 @@
 "#sponsors-wrapper .s-body p{font-size:.95rem;color:var(--s-slate);flex:1;}",
 "#sponsors-wrapper .s-more{font-size:.8rem;font-weight:700;letter-spacing:.08em;color:var(--s-orange-deep);}",
 "#sponsors-wrapper .s-cta{padding:0 0 clamp(64px,9vw,110px);}",
-"#sponsors-wrapper .s-cta-box{background:#0f172a;color:#fff;border-radius:32px;padding:clamp(28px,5vw,60px);text-align:center;}",
-"#sponsors-wrapper .s-cta-box .s-label{color:#ff8a3d;}",
-"#sponsors-wrapper .s-cta-h{font-size:clamp(1.6rem,4vw,2.6rem);margin:12px 0 18px;color:#fff;}",
-"#sponsors-wrapper .s-cta-box>p{max-width:700px;margin:0 auto;color:#cbd5e1;}",
-"#sponsors-wrapper .s-merit{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px auto 30px;max-width:900px;text-align:left;}",
-"#sponsors-wrapper .s-merit li{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:16px 18px;font-size:.92rem;color:#cbd5e1;}",
-"#sponsors-wrapper .s-merit b{display:block;color:#fff;font-size:1rem;margin-bottom:4px;}",
-"#sponsors-wrapper .s-btn{display:inline-block;background:var(--s-orange);color:#fff;font-weight:900;padding:14px 30px;border-radius:999px;transition:background .3s,transform .3s;}",
-"#sponsors-wrapper .s-btn:hover,#sponsors-wrapper .s-btn:focus-visible{background:#ea580c;transform:translateY(-2px);}",
-"#sponsors-wrapper .s-mail{margin-top:12px;font-size:.85rem;color:#94a3b8;word-break:break-all;}",
+"#sponsors-wrapper .s-cta-box{border-top:4px solid var(--s-orange);background:var(--s-bg-alt);padding:clamp(24px,4vw,44px) clamp(20px,4vw,48px);}",
+"#sponsors-wrapper .s-cta-h{font-size:clamp(1.4rem,3vw,1.9rem);font-weight:900;margin:0 0 12px;}",
+"#sponsors-wrapper .s-cta-text{max-width:820px;color:var(--s-slate);}",
+"#sponsors-wrapper .s-cta-cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,48px);margin:28px 0;}",
+"#sponsors-wrapper .s-cta-cols h4{font-size:1rem;font-weight:900;padding-bottom:8px;margin-bottom:10px;border-bottom:1px solid var(--s-border);}",
+"#sponsors-wrapper .s-cta-cols li{position:relative;padding-left:1.1em;margin:4px 0;font-size:.95rem;color:var(--s-slate);}",
+"#sponsors-wrapper .s-cta-cols li::before{content:\"\";position:absolute;left:0;top:.75em;width:6px;height:6px;background:var(--s-orange);}",
+"#sponsors-wrapper .s-cta-cols a{color:var(--s-orange-deep);text-decoration:underline;}",
+"#sponsors-wrapper .s-contact{border-top:1px solid var(--s-border);padding-top:20px;}",
+"#sponsors-wrapper .s-contact p{font-size:.95rem;color:var(--s-slate);}",
+"#sponsors-wrapper .s-mail{margin-top:6px;font-size:clamp(1rem,2.2vw,1.2rem);font-weight:700;word-break:break-all;}",
+"#sponsors-wrapper .s-mail a{color:var(--s-orange-deep);text-decoration:underline;text-underline-offset:3px;}",
+"#sponsors-wrapper .s-contact .s-sign{margin-top:2px;font-size:.85rem;}",
 "#sponsors-wrapper.s-js .s-reveal{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1);}",
 "#sponsors-wrapper.s-js .s-reveal.s-in{opacity:1;transform:none;}",
-"@media (max-width:760px){#sponsors-wrapper .s-merit{grid-template-columns:1fr;}#sponsors-wrapper .s-br{display:inline;}}",
+"@media (max-width:760px){#sponsors-wrapper .s-cta-cols{grid-template-columns:1fr;}#sponsors-wrapper .s-br{display:inline;}}",
 "@media (prefers-reduced-motion:reduce){#sponsors-wrapper.s-js .s-reveal{opacity:1;transform:none;transition:none;}}"
   ].join("\n");
 

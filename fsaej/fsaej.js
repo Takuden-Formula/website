@@ -29,8 +29,8 @@
   <section class="f-hero">
     <div class="f-wrap f-reveal">
       <span class="f-eyebrow">What&rsquo;s FSAEJ?</span>
-      <h1 class="f-hero-title">学生が、<br><span class="f-accent">&ldquo;自動車メーカー&rdquo;</span>になる。</h1>
-      <p class="f-hero-sub">学生フォーミュラ日本大会（FSAEJ）は、公益社団法人自動車技術会が主催する国際的なエンジニアリングコンペティション。学生が架空の自動車メーカーの開発チームとなり、小型レーシングカーを企画・設計・製作。技術・創造・チームワークの<strong>総合力</strong>を競います。</p>
+      <h1 class="f-hero-title">学生フォーミュラとは</h1>
+      <p class="f-hero-sub">学生フォーミュラ日本大会（FSAEJ）は、公益社団法人自動車技術会が主催する大会です。学生が仮想の自動車メーカーの開発チームとなって小型のレーシングカーを企画・設計・製作し、走行性能だけでなく、設計の考え方・コスト・企画の説明も含めて審査を受けます。</p>
       <dl class="f-facts">
         <div><dt>主催</dt><dd>自動車技術会</dd></div>
         <div><dt>審査</dt><dd>1000点満点</dd></div>
@@ -61,7 +61,7 @@
   <!-- ===== スコアの全体像 ===== -->
   <section class="f-section">
     <div class="f-wrap">
-      <div class="f-head f-reveal"><span class="f-num">01</span><span class="f-eyebrow-ink">Scoring</span><h2 class="f-h2">1000点で競う、総合力。</h2></div>
+      <div class="f-head f-reveal"><span class="f-num">01</span><span class="f-eyebrow-ink">Scoring</span><h2 class="f-h2">1000点満点の配点</h2></div>
       <div class="f-score f-reveal">
         <div class="f-score-legend">
           <span><i class="f-dot f-dot-static"></i>静的審査 <b class="f-count">325</b></span>
@@ -79,7 +79,7 @@
   <!-- ===== 審査の詳細 ===== -->
   <section class="f-section f-section-alt">
     <div class="f-wrap">
-      <div class="f-head f-reveal"><span class="f-num">02</span><span class="f-eyebrow-ink">Competition</span><h2 class="f-h2">3つの審査で、実力を証明</h2></div>
+      <div class="f-head f-reveal"><span class="f-num">02</span><span class="f-eyebrow-ink">Competition</span><h2 class="f-h2">審査の内容</h2></div>
       <div class="f-panels">
         <div class="f-panel f-reveal">
           <div class="f-panel-head"><div class="f-icon">${ICON.doc}</div><h3 class="f-panel-title">静的審査</h3><span class="f-panel-total"><span class="f-count">325</span><small>pt</small></span></div>
@@ -113,12 +113,12 @@
   <!-- ===== 1年間の流れ ===== -->
   <section class="f-section">
     <div class="f-wrap">
-      <div class="f-head f-reveal"><span class="f-num">03</span><span class="f-eyebrow-ink">Our Year</span><h2 class="f-h2">1年をかけて、1台を。</h2></div>
+      <div class="f-head f-reveal"><span class="f-num">03</span><span class="f-eyebrow-ink">Our Year</span><h2 class="f-h2">大会までの1年間</h2></div>
       <ol class="f-timeline">
-        <li class="f-step f-reveal"><span class="f-step-num">STEP 1</span><h4>企画・設計</h4><p>ターゲット市場を分析して車両コンセプトを決定。CADを駆使した詳細設計と解析を行います。</p></li>
+        <li class="f-step f-reveal"><span class="f-step-num">STEP 1</span><h4>企画・設計</h4><p>ターゲット市場を分析して車両コンセプトを決定。CADで詳細設計を行い、強度などを解析で確かめます。</p></li>
         <li class="f-step f-reveal"><span class="f-step-num">STEP 2</span><h4>製作・組み立て</h4><p>部品の調達から加工、組み立てまで。チーム全員で協力し、設計を形にしていきます。</p></li>
         <li class="f-step f-reveal"><span class="f-step-num">STEP 3</span><h4>テスト・改良</h4><p>実走行テストを重ねてデータを分析。問題点を洗い出し、大会に向けて最終調整します。</p></li>
-        <li class="f-step f-reveal"><span class="f-step-num">STEP 4</span><h4>大会本番（8月）</h4><p>静的審査・車検・動的審査。すべての審査で実力を証明し、1年間の成果を発揮します。</p></li>
+        <li class="f-step f-reveal"><span class="f-step-num">STEP 4</span><h4>大会本番（8月）</h4><p>静的審査・車検・動的審査。1年間かけて作った車両で審査を受けます。</p></li>
       </ol>
     </div>
   </section>
@@ -127,11 +127,11 @@
   <section class="f-ev">
     <span class="f-event-glow" aria-hidden="true"></span>
     <div class="f-wrap">
-      <div class="f-head f-reveal"><span class="f-num f-num-light">04</span><span class="f-eyebrow">Our Challenge</span><h2 class="f-h2 f-h2-light">EV（電気自動車）で挑む</h2></div>
+      <div class="f-head f-reveal"><span class="f-num f-num-light">04</span><span class="f-eyebrow">Our Challenge</span><h2 class="f-h2 f-h2-light">EVクラスでの取り組み</h2></div>
       <div class="f-features">
-        <div class="f-feature f-reveal"><div class="f-icon f-icon-dark">${ICON.bolt}</div><div><h4>高電圧システム</h4><p>ルールで上限 600V（直流）と定められた高電圧システムに、車載用モーター・インバータと電池モジュールで挑みます。ガソリン車に負けない加速を目指します。</p></div></div>
-        <div class="f-feature f-reveal"><div class="f-icon f-icon-dark">${ICON.shield}</div><div><h4>安全設計</h4><p>絶縁監視装置（IMD）や遮断回路を備え、電池の監視装置（AMS）は自作。異常時には高電圧を確実に遮断する多重の安全設計です。</p></div></div>
-        <div class="f-feature f-reveal"><div class="f-icon f-icon-dark">${ICON.battery}</div><div><h4>エネルギーマネジメント</h4><p>BMSでセルの電圧・温度を常時監視。限られた電力で最大の性能を引き出します。</p></div></div>
+        <div class="f-feature f-reveal"><div class="f-icon f-icon-dark">${ICON.bolt}</div><div><h4>高電圧システム</h4><p>ルールで上限 600V（直流）と定められた高電圧システムに、車載用のモーター・インバータと電池モジュールを使います。</p></div></div>
+        <div class="f-feature f-reveal"><div class="f-icon f-icon-dark">${ICON.shield}</div><div><h4>安全設計</h4><p>絶縁監視装置（IMD）や遮断回路を備え、電池の監視装置（AMS）は自作。異常があれば高電圧を遮断します。</p></div></div>
+        <div class="f-feature f-reveal"><div class="f-icon f-icon-dark">${ICON.battery}</div><div><h4>エネルギーマネジメント</h4><p>BMSでセルの電圧・温度を監視しています。</p></div></div>
         <div class="f-feature f-reveal"><div class="f-icon f-icon-dark">${ICON.scope}</div><div><h4>2027年ルールへの対応</h4><p>2026年9月に公開された Formula SAE Rules 2027 を読み込み、フレーム・電池・高電圧回路の設計に反映しています。12月発行の日本大会の規則も確認して進めます。</p></div></div>
       </div>
     </div>
@@ -140,8 +140,8 @@
   <!-- ===== CTA ===== -->
   <section class="f-cta">
     <div class="f-wrap f-reveal">
-      <h2 class="f-cta-title">2027、Aichi Sky Expoで会おう。</h2>
-      <p class="f-cta-sub">TAKUDENは、この舞台で世界と競うマシンを、学生の手で創り上げます。</p>
+      <h2 class="f-cta-title">学生フォーミュラ日本大会2027</h2>
+      <p class="f-cta-sub">2027年8月23日〜28日、Aichi Sky Expo（愛知県）で開かれます。TAKUDENはEVクラスでの初参戦を目指しています。</p>
       <a class="f-cta-btn" href="https://www.jsae.or.jp/formula/" target="_blank" rel="noopener">大会公式サイトを見る <span aria-hidden="true">→</span></a>
     </div>
   </section>

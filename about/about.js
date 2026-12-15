@@ -41,7 +41,7 @@
     return '<div id="about-wrapper">' +
     '<section class="a-hero"><div class="a-wrap a-reveal">' +
       '<p class="a-label">About us</p>' +
-      '<h2 class="a-display">挑戦した分だけ、<br><span class="a-accent">強くなる。</span></h2>' +
+      '<h2 class="a-display">チームについて</h2>' +
       '<p class="a-lead">' + esc(ABOUT.lead) + '</p>' +
       '<ul class="a-facts">' + ABOUT.facts.map(function (f) { return '<li><b>' + esc(f[1]) + '</b><span>' + esc(f[0]) + '</span></li>'; }).join("") + '</ul>' +
     '</div></section>' +
@@ -64,7 +64,7 @@
     '</div></section>' +
 
     '<section class="a-sec"><div class="a-wrap"><div class="a-cta a-reveal">' +
-      '<h3 class="a-display">一緒にマシンをつくろう。</h3>' +
+      '<h3 class="a-display">部員を募集しています</h3>' +
       '<p>学部・学年・経験は問いません。見学はいつでも歓迎です。</p>' +
       '<div class="a-btns"><a class="a-btn" href="https://takuden.jimdofree.com/join-us/">Join Us<span aria-hidden="true"> →</span></a><a class="a-btn a-btn-ghost" href="https://takuden.jimdofree.com/sponsors/">ご支援企業の皆様<span aria-hidden="true"> →</span></a></div>' +
     '</div></div></section>' +

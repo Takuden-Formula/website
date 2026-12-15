@@ -34,7 +34,7 @@
     return '<div id="history-wrapper">' +
       '<section class="h-hero"><div class="h-wrap h-reveal">' +
         '<p class="h-label">History</p>' +
-        '<h2 class="h-display">30年のものづくりを、<br class="h-br">次のフォーミュラへ。</h2>' +
+        '<h2 class="h-display">沿革</h2>' +
         '<p class="h-lead">拓殖大学電気自動車同好会は1994年に愛好会として発足し、2024年に活動30年を迎えました。電動カーや電動バイクの製作、EVラリーへの出場を経て、現在は学生フォーミュラ日本大会への出場を目標に活動しています。</p>' +
       '</div></section>' +
       '<section class="h-line"><div class="h-wrap"><ol class="h-list">' + TIMELINE.map(item).join("") + '</ol></div></section>' +

@@ -60,7 +60,7 @@
     <div class="tk-wrap">
       <div class="tk-reveal">
         <h2 class="tk-label">About TAKUDEN</h2>
-        <h3 class="tk-display tk-intro-h">設計も、溶接も、<br><span class="tk-accent">高電圧回路も。</span></h3>
+        <h3 class="tk-display tk-intro-h">チームについて</h3>
         <p class="tk-intro-lead">拓殖大学電気自動車同好会（TAKUDEN FORMULA）は、八王子国際キャンパスを拠点に、電気で走るフォーミュラカーを自分たちで設計・製作しているチームです。<b>学生フォーミュラ日本大会2027（EVクラス）への初参戦</b>を目指し、企業の皆様のご支援をいただきながら活動しています。</p>
       </div>
       <ul class="tk-intro-facts tk-reveal">
@@ -184,7 +184,7 @@
       <div class="tk-act-row tk-reveal">
         <div class="tk-act-text">
           <h4>フォーミュラ製作</h4>
-          <p>CAD設計からモーター制御、部品加工まで。自分たちの手で一台のマシンを組み上げます。理論が形になる瞬間の感動を。</p>
+          <p>譲り受けたフレームをもとに、足回りの設計・溶接、高電圧回路、車両の制御プログラムまで、部員で分担して製作しています。</p>
         </div>
         <div class="tk-act-media"><div class="tk-slider">
           <div class="tk-slide"><img loading="lazy" decoding="async" alt="フォーミュラ製作の様子1" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/iccc146649565aa42/version/1760520322/image.jpg"></div>
@@ -199,7 +199,7 @@
       <div class="tk-act-row tk-flip tk-reveal">
         <div class="tk-act-text">
           <h4>自動車工学勉強会</h4>
-          <p>基礎からEVシステムの仕組みまで、実車を用いて楽しく学びます。理論を実践に落とし込むTAKUDENの土台です。</p>
+          <p>新入部員向けに、マイコンでモーターを動かす入門などの勉強会を開いています。</p>
         </div>
         <div class="tk-act-media"><div class="tk-slider">
           <div class="tk-slide"><img loading="lazy" decoding="async" alt="自動車工学勉強会の様子1" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/i3f692b942fe7e34c/version/1760367218/image.jpg"></div>
@@ -212,7 +212,7 @@
       <div class="tk-act-row tk-reveal">
         <div class="tk-act-text">
           <h4 class="tk-accent">文化祭</h4>
-          <p>ラジコン体験や模擬店を通じ、EVの魅力を社会に伝えています。地域の方々にものづくりの楽しさを届けるイベントです。</p>
+          <p>高尾祭・紅陵祭で、自作ラジコンの操作体験や、3Dプリンタで作った遊星歯車キーホルダーの組み立て体験、フレーム模型と部品の展示を行っています。</p>
         </div>
         <div class="tk-act-media"><div class="tk-slider">
           <div class="tk-slide"><img loading="lazy" decoding="async" alt="文化祭の様子1" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/iabe0fb4556b89480/version/1766899512/image.jpg"></div>
@@ -226,7 +226,7 @@
       <div class="tk-act-row tk-flip tk-reveal">
         <div class="tk-act-text">
           <h4>講習会・見学</h4>
-          <p>自動車技術会主催の講習会参加や他大学チームとの交流。常に最新のトレンドを外部から吸収し、進化を止めません。</p>
+          <p>自動車技術会の講習会や、他大学チームとの交流に参加しています。日本EVフェスティバル2026では運営スタッフも務めました。</p>
         </div>
         <div class="tk-act-media"><div class="tk-slider">
           <div class="tk-slide"><img loading="lazy" decoding="async" alt="講習会・見学の様子1" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/ia53da6b245e19f6f/version/1760367218/image.jpg"></div>
@@ -242,7 +242,7 @@
       <div class="tk-act-row tk-reveal">
         <div class="tk-act-text">
           <h4>スポンサー交流</h4>
-          <p>多くのスポンサー企業様からの温かいご支援。技術指導を通じた交流は、次世代エンジニアにとって最高の成長の場です。</p>
+          <p>企業の皆様から部品や機材のご提供をいただき、バッテリー安全講習会などの技術指導も受けています。</p>
         </div>
         <div class="tk-act-media"><div class="tk-slider">
           <div class="tk-slide"><img loading="lazy" decoding="async" alt="スポンサー交流の様子1" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg:rotate=180/path/s526a7478a3a00671/image/i28773fc6927f9c29/version/1766762591/image.jpg"></div>
