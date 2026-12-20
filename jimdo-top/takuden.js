@@ -77,7 +77,7 @@
       <div class="tk-intro-links tk-reveal">
         <a href="https://takuden.jimdofree.com/what-s-fsaej/">学生フォーミュラとは <span aria-hidden="true">→</span></a>
         <a href="https://takuden.jimdofree.com/what-s-fsaej/about-us/">チームについて <span aria-hidden="true">→</span></a>
-        <a href="https://takuden-formula.github.io/website/report/files/report-07.pdf" target="_blank" rel="noopener" class="tk-intro-report" aria-label="最新の活動報告書（第7回）のPDFを開く（新しいタブ）">最新の活動報告書 <span aria-hidden="true">→</span></a><!-- 新しい号を出したら report-NN.pdf を差し替える -->
+        <a href="https://takuden-formula.github.io/website/report/files/report-06.pdf" target="_blank" rel="noopener" class="tk-intro-report" aria-label="最新の活動報告書（第6回）のPDFを開く（新しいタブ）">最新の活動報告書 <span aria-hidden="true">→</span></a><!-- 新しい号を出したら report-NN.pdf を差し替える -->
         <a href="https://takuden.jimdofree.com/join-us/" class="tk-intro-join">部員募集・見学 <span aria-hidden="true">→</span></a>
       </div>
     </div>
