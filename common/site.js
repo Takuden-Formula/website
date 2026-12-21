@@ -13,7 +13,7 @@
   if (window.__takudenSite) return;
   window.__takudenSite = true;
 
-  var GA_ID = "";     // 例: "G-ABCDE12345"
+  var GA_ID = "G-F4RCFRQ251";  // GA4「TAKUDEN FORMULA ＞ 公式サイト」（2026-12-21 作成）
   var CF_TOKEN = "";  // 例: "0123456789abcdef0123456789abcdef"
 
   var host = location.hostname;
