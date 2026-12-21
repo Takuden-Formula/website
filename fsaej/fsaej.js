@@ -11,6 +11,8 @@
    ============================================================ */
 (function () {
   "use strict";
+  // 全ページ共通（アクセス解析・検索エンジン向けの情報）を読み込む → common/site.js
+  (function () { var me = (document.currentScript && document.currentScript.src) || ""; var m = me.match(/^(.*)\/[^\/]+\/[^\/]+\.js(\?|#|$)/); var s = document.createElement("script"); s.src = (m ? m[1] : "https://takuden-formula.github.io/website") + "/common/site.js"; document.head.appendChild(s); })();
 
   var ICON = {
     doc:    '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>',

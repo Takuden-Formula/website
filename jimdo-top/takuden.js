@@ -8,6 +8,8 @@
    ============================================================ */
 (function () {
   "use strict";
+  // 全ページ共通（アクセス解析・検索エンジン向けの情報）を読み込む → common/site.js
+  (function () { var me = (document.currentScript && document.currentScript.src) || ""; var m = me.match(/^(.*)\/[^\/]+\/[^\/]+\.js(\?|#|$)/); var s = document.createElement("script"); s.src = (m ? m[1] : "https://takuden-formula.github.io/website") + "/common/site.js"; document.head.appendChild(s); })();
 
   // 自分の配信元（GitHub Pages またはローカル確認）から calendar.js の場所を決める
   var SELF = (document.currentScript && document.currentScript.src) || "";

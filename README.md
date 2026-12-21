@@ -24,6 +24,7 @@ Jimdoには小さな「ローダー」だけを貼り、そこからPagesの `ta
 | `about/about.js` | **「About us」ページ本体**。`#about-root` に描画。文面は `ABOUT` オブジェクト |
 | `gallery/gallery.js` | **「Gallery」ページ本体**。`#gallery-root` に描画。新しい写真は `photos/` に置いて `NEW` に足す。年ごとの写真は `YEARS`（Jimdo に上げた画像の URL）。Jimdo に直接置いた旧ギャラリーは消さずに、表示時に隠す |
 | `calendar/calendar.js` | **活動カレンダー**（ホームの最新情報の下）。`#calendar-root` に描画。ホームの `takuden.js` が読み込む。定例活動は `WEEKLY`（休みは `skip`）、単発の予定は `EVENTS` に1件ずつ足す |
+| `common/site.js` | **全ページ共通**（アクセス解析・検索エンジン向けの団体情報 JSON-LD）。各ページ本体 JS の先頭が読み込む。**解析を始めるときは `GA_ID`（GA4 の測定 ID）か `CF_TOKEN`（Cloudflare Web Analytics）を埋めて push するだけ**（Jimdo は触らない）。空のあいだ・localhost・Jimdo の編集中は何も送らない。反映は push から最大10分ほど（Pages のキャッシュ）。**GA4 を始めるときは Jimdo のプライバシーポリシーに「Google アナリティクスを使い Cookie で閲覧情報を Google に送る」旨の追記が必要**（GA の利用規約）。読み込みの1行は9つのページ本体 JS で共通なので、直すときは一括置換する |
 | `viewer/` | トップ・About us に埋め込む **3Dビューアー**（2027 車両フレーム V4＋足回り、`frame-v4.glb` Draco 圧縮 約0.5MB） |
 | `brand/` | **チームロゴ**（2026-10-16 制定）。`logo.png`（白地用）・`logo-white.png`（黒地用）・`mark*.png`（記号のみ）。元データは Teams `05_広報/ロゴ/チームロゴ.jpg` から背景を透過して作成 |
 | `photos/` | トップの「写真で見る2026年」の写真（長辺1600px）。元は Teams `05_広報/写真/2026/`。顔が分かる写真・資料や画面の文字が読める写真は使わない |

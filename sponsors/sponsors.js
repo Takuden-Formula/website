@@ -10,6 +10,8 @@
    ============================================================ */
 (function () {
   "use strict";
+  // 全ページ共通（アクセス解析・検索エンジン向けの情報）を読み込む → common/site.js
+  (function () { var me = (document.currentScript && document.currentScript.src) || ""; var m = me.match(/^(.*)\/[^\/]+\/[^\/]+\.js(\?|#|$)/); var s = document.createElement("script"); s.src = (m ? m[1] : "https://takuden-formula.github.io/website") + "/common/site.js"; document.head.appendChild(s); })();
   var IMG = location.hostname === "localhost" ? "/sponsors/logos/" : "https://takuden-formula.github.io/website/sponsors/logos/";
 
   /* name: 表示名 / what: ご支援内容 / url: 関連サイト / logo: sponsors/logos/ のファイル名（無ければ社名を文字で表示） */

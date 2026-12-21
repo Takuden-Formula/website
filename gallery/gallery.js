@@ -12,6 +12,8 @@
    ============================================================ */
 (function () {
   "use strict";
+  // 全ページ共通（アクセス解析・検索エンジン向けの情報）を読み込む → common/site.js
+  (function () { var me = (document.currentScript && document.currentScript.src) || ""; var m = me.match(/^(.*)\/[^\/]+\/[^\/]+\.js(\?|#|$)/); var s = document.createElement("script"); s.src = (m ? m[1] : "https://takuden-formula.github.io/website") + "/common/site.js"; document.head.appendChild(s); })();
 
   var SELF = (document.currentScript && document.currentScript.src) || "";
   var BASE = /\/gallery\/gallery\.js/.test(SELF)

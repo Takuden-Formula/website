@@ -9,6 +9,8 @@
    ============================================================ */
 (function () {
   "use strict";
+  // 全ページ共通（アクセス解析・検索エンジン向けの情報）を読み込む → common/site.js
+  (function () { var me = (document.currentScript && document.currentScript.src) || ""; var m = me.match(/^(.*)\/[^\/]+\/[^\/]+\.js(\?|#|$)/); var s = document.createElement("script"); s.src = (m ? m[1] : "https://takuden-formula.github.io/website") + "/common/site.js"; document.head.appendChild(s); })();
 
   var ABOUT = {
     lead: "拓殖大学電気自動車同好会（TAKUDEN FORMULA）は、八王子国際キャンパスを拠点に、電気で走るフォーミュラカーを自分たちの手で設計・製作しているチームです。学生フォーミュラ日本大会2027への初参戦を目指し、企業の皆様のご支援をいただきながら、設計・解析・加工・電子回路・制御まで一台のマシンに取り組んでいます。",
