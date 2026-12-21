@@ -37,7 +37,7 @@
       <a href="#contact">Contact</a>
     </nav>
     <div class="tk-header-right">
-      <a href="https://takuden.jimdofree.com/join-us/" class="tk-cta">Join Us</a>
+      <a href="https://takuden-formula.github.io/website/join-us/" class="tk-cta">Join Us</a>
       <button class="tk-burger" id="tk-burger" aria-label="メニューを開く" aria-expanded="false" aria-controls="tk-nav"><span></span><span></span><span></span></button>
     </div>
   </header>
@@ -53,7 +53,7 @@
         <span class="tk-count-num"><b id="tk-days">―</b><small id="tk-days-unit">DAYS</small></span>
         <span class="tk-count-date">2027.08.23 – 08.28　Aichi Sky Expo（愛知県）</span>
       </div>
-      <div class="tk-top-cta"><a href="#about" class="tk-btn">チームを知る</a><a href="https://takuden.jimdofree.com/join-us/" class="tk-btn tk-btn-o">部員募集・見学</a></div>
+      <div class="tk-top-cta"><a href="#about" class="tk-btn">チームを知る</a><a href="https://takuden-formula.github.io/website/join-us/" class="tk-btn tk-btn-o">部員募集・見学</a></div>
     </div>
     <div class="tk-top-slash" aria-hidden="true"><i></i><i></i><i></i></div>
   </section>
@@ -77,10 +77,10 @@
         <li class="tk-reveal"><span class="tk-intro-num">03</span><h4>伝える・広げる</h4><p>文化祭でのラジコン体験や展示、活動報告書、SNSで、EVとものづくりの楽しさを発信しています。</p></li>
       </ol>
       <div class="tk-intro-links tk-reveal">
-        <a href="https://takuden.jimdofree.com/what-s-fsaej/">学生フォーミュラとは <span aria-hidden="true">→</span></a>
-        <a href="https://takuden.jimdofree.com/what-s-fsaej/about-us/">チームについて <span aria-hidden="true">→</span></a>
+        <a href="https://takuden-formula.github.io/website/what-s-fsaej/">学生フォーミュラとは <span aria-hidden="true">→</span></a>
+        <a href="https://takuden-formula.github.io/website/what-s-fsaej/about-us/">チームについて <span aria-hidden="true">→</span></a>
         <a href="https://takuden-formula.github.io/website/report/files/report-06.pdf" target="_blank" rel="noopener" class="tk-intro-report" aria-label="最新の活動報告書（第6回）のPDFを開く（新しいタブ）">最新の活動報告書 <span aria-hidden="true">→</span></a><!-- 新しい号を出したら report-NN.pdf を差し替える -->
-        <a href="https://takuden.jimdofree.com/join-us/" class="tk-intro-join">部員募集・見学 <span aria-hidden="true">→</span></a>
+        <a href="https://takuden-formula.github.io/website/join-us/" class="tk-intro-join">部員募集・見学 <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
@@ -189,12 +189,12 @@
           <p>譲り受けたフレームをもとに、足回りの設計・溶接、高電圧回路、車両の制御プログラムまで、部員で分担して製作しています。</p>
         </div>
         <div class="tk-act-media"><div class="tk-slider">
-          <div class="tk-slide"><img loading="lazy" decoding="async" alt="フォーミュラ製作の様子1" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/iccc146649565aa42/version/1760520322/image.jpg"></div>
-          <div class="tk-slide"><img loading="lazy" decoding="async" alt="フォーミュラ製作の様子2" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=png/path/s526a7478a3a00671/image/i17bdb36bf0eb381b/version/1766899512/image.png"></div>
-            <div class="tk-slide"><img loading="lazy" decoding="async" alt="フォーミュラ製作の様子3" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/i7cf2a5f3ca546fd5/version/1786381229/image.jpg"></div>
-            <div class="tk-slide"><img loading="lazy" decoding="async" alt="フォーミュラ製作の様子4" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/i5d6fe09d9f566fbb/version/1786381205/image.jpg"></div>
-            <div class="tk-slide"><img loading="lazy" decoding="async" alt="フォーミュラ製作の様子5" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg:rotate=-180/path/s526a7478a3a00671/image/i0db620bf950fd607/version/1786381227/image.jpg"></div>
-            <div class="tk-slide"><img loading="lazy" decoding="async" alt="フォーミュラ製作の様子6" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg:rotate=90/path/s526a7478a3a00671/image/ic5b575b5bf5fb15f/version/1786381229/image.jpg"></div>
+          <div class="tk-slide"><img loading="lazy" decoding="async" alt="フォーミュラ製作の様子1" src="https://takuden-formula.github.io/website/assets/jimdo/iccc146649565aa42.jpg"></div>
+          <div class="tk-slide"><img loading="lazy" decoding="async" alt="フォーミュラ製作の様子2" src="https://takuden-formula.github.io/website/assets/jimdo/i17bdb36bf0eb381b.png"></div>
+            <div class="tk-slide"><img loading="lazy" decoding="async" alt="フォーミュラ製作の様子3" src="https://takuden-formula.github.io/website/assets/jimdo/i7cf2a5f3ca546fd5.jpg"></div>
+            <div class="tk-slide"><img loading="lazy" decoding="async" alt="フォーミュラ製作の様子4" src="https://takuden-formula.github.io/website/assets/jimdo/i5d6fe09d9f566fbb.jpg"></div>
+            <div class="tk-slide"><img loading="lazy" decoding="async" alt="フォーミュラ製作の様子5" src="https://takuden-formula.github.io/website/assets/jimdo/i0db620bf950fd607.jpg"></div>
+            <div class="tk-slide"><img loading="lazy" decoding="async" alt="フォーミュラ製作の様子6" src="https://takuden-formula.github.io/website/assets/jimdo/ic5b575b5bf5fb15f_1600.jpg"></div>
         </div></div>
       </div>
 
@@ -204,10 +204,10 @@
           <p>新入部員向けに、マイコンでモーターを動かす入門などの勉強会を開いています。</p>
         </div>
         <div class="tk-act-media"><div class="tk-slider">
-          <div class="tk-slide"><img loading="lazy" decoding="async" alt="自動車工学勉強会の様子1" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/i3f692b942fe7e34c/version/1760367218/image.jpg"></div>
-          <div class="tk-slide"><img loading="lazy" decoding="async" alt="自動車工学勉強会の様子2" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/i974ef2fc370f343e/version/1760367218/image.jpg"></div>
-          <div class="tk-slide"><img loading="lazy" decoding="async" alt="自動車工学勉強会の様子3" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/i870bdefc826eb9d3/version/1766837978/image.jpg"></div>
-          <div class="tk-slide"><img loading="lazy" decoding="async" alt="自動車工学勉強会の様子4" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/i39267aacc5cf642f/version/1766762592/image.jpg"></div>
+          <div class="tk-slide"><img loading="lazy" decoding="async" alt="自動車工学勉強会の様子1" src="https://takuden-formula.github.io/website/assets/jimdo/i3f692b942fe7e34c.jpg"></div>
+          <div class="tk-slide"><img loading="lazy" decoding="async" alt="自動車工学勉強会の様子2" src="https://takuden-formula.github.io/website/assets/jimdo/i974ef2fc370f343e.jpg"></div>
+          <div class="tk-slide"><img loading="lazy" decoding="async" alt="自動車工学勉強会の様子3" src="https://takuden-formula.github.io/website/assets/jimdo/i870bdefc826eb9d3.jpg"></div>
+          <div class="tk-slide"><img loading="lazy" decoding="async" alt="自動車工学勉強会の様子4" src="https://takuden-formula.github.io/website/assets/jimdo/i39267aacc5cf642f.jpg"></div>
         </div></div>
       </div>
 
@@ -217,11 +217,11 @@
           <p>高尾祭・紅陵祭で、自作ラジコンの操作体験や、3Dプリンタで作った遊星歯車キーホルダーの組み立て体験、フレーム模型と部品の展示を行っています。</p>
         </div>
         <div class="tk-act-media"><div class="tk-slider">
-          <div class="tk-slide"><img loading="lazy" decoding="async" alt="文化祭の様子1" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/iabe0fb4556b89480/version/1766899512/image.jpg"></div>
-          <div class="tk-slide"><img loading="lazy" decoding="async" alt="文化祭の様子2" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/i769ddf6cb25e6b6a/version/1766899512/image.jpg"></div>
-          <div class="tk-slide"><img loading="lazy" decoding="async" alt="文化祭の様子3" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/i8e2996a6b094235e/version/1766899512/image.jpg"></div>
-            <div class="tk-slide"><img loading="lazy" decoding="async" alt="文化祭の様子4" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/ibb0c085cd140ae91/version/1786381227/image.jpg"></div>
-            <div class="tk-slide"><img loading="lazy" decoding="async" alt="文化祭の様子5" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/i2ca10b218ff5cfa2/version/1786381227/image.jpg"></div>
+          <div class="tk-slide"><img loading="lazy" decoding="async" alt="文化祭の様子1" src="https://takuden-formula.github.io/website/assets/jimdo/iabe0fb4556b89480.jpg"></div>
+          <div class="tk-slide"><img loading="lazy" decoding="async" alt="文化祭の様子2" src="https://takuden-formula.github.io/website/assets/jimdo/i769ddf6cb25e6b6a.jpg"></div>
+          <div class="tk-slide"><img loading="lazy" decoding="async" alt="文化祭の様子3" src="https://takuden-formula.github.io/website/assets/jimdo/i8e2996a6b094235e.jpg"></div>
+            <div class="tk-slide"><img loading="lazy" decoding="async" alt="文化祭の様子4" src="https://takuden-formula.github.io/website/assets/jimdo/ibb0c085cd140ae91.jpg"></div>
+            <div class="tk-slide"><img loading="lazy" decoding="async" alt="文化祭の様子5" src="https://takuden-formula.github.io/website/assets/jimdo/i2ca10b218ff5cfa2.jpg"></div>
         </div></div>
       </div>
 
@@ -231,13 +231,13 @@
           <p>自動車技術会の講習会や、他大学チームとの交流に参加しています。日本EVフェスティバル2026では運営スタッフも務めました。</p>
         </div>
         <div class="tk-act-media"><div class="tk-slider">
-          <div class="tk-slide"><img loading="lazy" decoding="async" alt="講習会・見学の様子1" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/ia53da6b245e19f6f/version/1760367218/image.jpg"></div>
-          <div class="tk-slide"><img loading="lazy" decoding="async" alt="講習会・見学の様子2" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/i1962c6c6c4ae73cb/version/1760367218/image.jpg"></div>
-          <div class="tk-slide"><img loading="lazy" decoding="async" alt="講習会・見学の様子3" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/i383d0aa4460cc038/version/1766762591/image.jpg"></div>
-          <div class="tk-slide"><img loading="lazy" decoding="async" alt="講習会・見学の様子4" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/i128c5c5b0f5d12d5/version/1766899512/image.jpg"></div>
-          <div class="tk-slide"><img loading="lazy" decoding="async" alt="講習会・見学の様子5" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/i7252419ab623f34f/version/1766899512/image.jpg"></div>
-          <div class="tk-slide"><img loading="lazy" decoding="async" alt="講習会・見学の様子6" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/i50896103408c0a69/version/1760367218/image.jpg"></div>
-            <div class="tk-slide"><img loading="lazy" decoding="async" alt="講習会・見学の様子7" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/i7055fbb182da7b7e/version/1786381210/image.jpg"></div>
+          <div class="tk-slide"><img loading="lazy" decoding="async" alt="講習会・見学の様子1" src="https://takuden-formula.github.io/website/assets/jimdo/ia53da6b245e19f6f.jpg"></div>
+          <div class="tk-slide"><img loading="lazy" decoding="async" alt="講習会・見学の様子2" src="https://takuden-formula.github.io/website/assets/jimdo/i1962c6c6c4ae73cb.jpg"></div>
+          <div class="tk-slide"><img loading="lazy" decoding="async" alt="講習会・見学の様子3" src="https://takuden-formula.github.io/website/assets/jimdo/i383d0aa4460cc038.jpg"></div>
+          <div class="tk-slide"><img loading="lazy" decoding="async" alt="講習会・見学の様子4" src="https://takuden-formula.github.io/website/assets/jimdo/i128c5c5b0f5d12d5.jpg"></div>
+          <div class="tk-slide"><img loading="lazy" decoding="async" alt="講習会・見学の様子5" src="https://takuden-formula.github.io/website/assets/jimdo/i7252419ab623f34f.jpg"></div>
+          <div class="tk-slide"><img loading="lazy" decoding="async" alt="講習会・見学の様子6" src="https://takuden-formula.github.io/website/assets/jimdo/i50896103408c0a69.jpg"></div>
+            <div class="tk-slide"><img loading="lazy" decoding="async" alt="講習会・見学の様子7" src="https://takuden-formula.github.io/website/assets/jimdo/i7055fbb182da7b7e.jpg"></div>
         </div></div>
       </div>
 
@@ -247,11 +247,11 @@
           <p>企業の皆様から部品や機材のご提供をいただき、バッテリー安全講習会などの技術指導も受けています。</p>
         </div>
         <div class="tk-act-media"><div class="tk-slider">
-          <div class="tk-slide"><img loading="lazy" decoding="async" alt="スポンサー交流の様子1" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg:rotate=180/path/s526a7478a3a00671/image/i28773fc6927f9c29/version/1766762591/image.jpg"></div>
-          <div class="tk-slide"><img loading="lazy" decoding="async" alt="スポンサー交流の様子2" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=png/path/s526a7478a3a00671/image/i89b009d85d7d19c2/version/1766899512/image.png"></div>
-            <div class="tk-slide"><img loading="lazy" decoding="async" alt="スポンサー交流の様子3" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/i55a1cdc3581a5b5a/version/1786381229/image.jpg"></div>
-            <div class="tk-slide"><img loading="lazy" decoding="async" alt="スポンサー交流の様子4" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/ifd454fa454e79cac/version/1786422413/image.jpg"></div>
-            <div class="tk-slide"><img loading="lazy" decoding="async" alt="スポンサー交流の様子5" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/ic70ea485000c65b0/version/1786422418/image.jpg"></div>
+          <div class="tk-slide"><img loading="lazy" decoding="async" alt="スポンサー交流の様子1" src="https://takuden-formula.github.io/website/assets/jimdo/i28773fc6927f9c29.jpg"></div>
+          <div class="tk-slide"><img loading="lazy" decoding="async" alt="スポンサー交流の様子2" src="https://takuden-formula.github.io/website/assets/jimdo/i89b009d85d7d19c2.png"></div>
+            <div class="tk-slide"><img loading="lazy" decoding="async" alt="スポンサー交流の様子3" src="https://takuden-formula.github.io/website/assets/jimdo/i55a1cdc3581a5b5a.jpg"></div>
+            <div class="tk-slide"><img loading="lazy" decoding="async" alt="スポンサー交流の様子4" src="https://takuden-formula.github.io/website/assets/jimdo/ifd454fa454e79cac.jpg"></div>
+            <div class="tk-slide"><img loading="lazy" decoding="async" alt="スポンサー交流の様子5" src="https://takuden-formula.github.io/website/assets/jimdo/ic70ea485000c65b0.jpg"></div>
         </div></div>
       </div>
 
@@ -261,10 +261,10 @@
           <p>我々の活動を多くの方に知ってもらうために、Xやインスタグラム、HPを運用しています！いつでも新メンバーを募集しています！！</p>
         </div>
         <div class="tk-act-media"><div class="tk-slider">
-          <div class="tk-slide"><img loading="lazy" decoding="async" alt="広報活動の様子1" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=png/path/s526a7478a3a00671/image/ie05babe034ac5fba/version/1766837981/image.png"></div>
-          <div class="tk-slide"><img loading="lazy" decoding="async" alt="広報活動の様子2" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/i24db6b86a01faa96/version/1766762591/image.jpg"></div>
-            <div class="tk-slide"><img loading="lazy" decoding="async" alt="広報活動の様子3" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/if06f6693808513de/version/1786381229/image.jpg"></div>
-            <div class="tk-slide"><img loading="lazy" decoding="async" alt="広報活動の様子4" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1600x1200:format=jpg/path/s526a7478a3a00671/image/i352a173732a64b5d/version/1786381194/image.jpg"></div>
+          <div class="tk-slide"><img loading="lazy" decoding="async" alt="広報活動の様子1" src="https://takuden-formula.github.io/website/assets/jimdo/ie05babe034ac5fba_1600.png"></div>
+          <div class="tk-slide"><img loading="lazy" decoding="async" alt="広報活動の様子2" src="https://takuden-formula.github.io/website/assets/jimdo/i24db6b86a01faa96.jpg"></div>
+            <div class="tk-slide"><img loading="lazy" decoding="async" alt="広報活動の様子3" src="https://takuden-formula.github.io/website/assets/jimdo/if06f6693808513de.jpg"></div>
+            <div class="tk-slide"><img loading="lazy" decoding="async" alt="広報活動の様子4" src="https://takuden-formula.github.io/website/assets/jimdo/i352a173732a64b5d.jpg"></div>
         </div></div>
       </div>
     </div>
@@ -275,9 +275,9 @@
       <h2 class="tk-label">Latest Activities</h2>
       <h3 class="tk-display tk-social-h">OFFICIAL SNS</h3>
       <div class="tk-sns-grid">
-        <div class="tk-sns ig"><a href="https://www.instagram.com/takudai_ev/?locale=ja_JP" target="_blank" rel="noopener" aria-label="Instagram（新しいタブで開く）"><img loading="lazy" alt="Instagram" src="https://image.jimcdn.com/app/cms/image/transf/dimension=512x512:format=png/path/s526a7478a3a00671/image/ie05babe034ac5fba/version/1766837981/image.png"></a><span>Instagram</span></div>
-        <div class="tk-sns x"><a href="https://x.com/takudai_ev" target="_blank" rel="noopener" aria-label="X（新しいタブで開く）"><img loading="lazy" alt="X (Twitter)" src="https://image.jimcdn.com/app/cms/image/transf/dimension=512x512:format=png/path/s526a7478a3a00671/image/i9713588295e7af31/version/1771049063/image.png"></a><span>X (Twitter)</span></div>
-        <div class="tk-sns line"><a href="https://lin.ee/PRW5jYj" target="_blank" rel="noopener" aria-label="公式LINE（新しいタブで開く）"><img loading="lazy" alt="LINE" src="https://image.jimcdn.com/app/cms/image/transf/dimension=512x512:format=png/path/s526a7478a3a00671/image/ibd212acac6884a45/version/1771049447/image.png"></a><span>Official LINE</span></div>
+        <div class="tk-sns ig"><a href="https://www.instagram.com/takudai_ev/?locale=ja_JP" target="_blank" rel="noopener" aria-label="Instagram（新しいタブで開く）"><img loading="lazy" alt="Instagram" src="https://takuden-formula.github.io/website/assets/jimdo/ie05babe034ac5fba.png"></a><span>Instagram</span></div>
+        <div class="tk-sns x"><a href="https://x.com/takudai_ev" target="_blank" rel="noopener" aria-label="X（新しいタブで開く）"><img loading="lazy" alt="X (Twitter)" src="https://takuden-formula.github.io/website/assets/jimdo/i9713588295e7af31.png"></a><span>X (Twitter)</span></div>
+        <div class="tk-sns line"><a href="https://lin.ee/PRW5jYj" target="_blank" rel="noopener" aria-label="公式LINE（新しいタブで開く）"><img loading="lazy" alt="LINE" src="https://takuden-formula.github.io/website/assets/jimdo/ibd212acac6884a45.png"></a><span>Official LINE</span></div>
       </div>
       <div class="tk-powr powr-instagram-feed" id="31fb00ef_1766752302"></div>
     </div>
@@ -290,9 +290,9 @@
       <h3 class="tk-display tk-contact-h">お問い合わせ</h3>
       <a class="tk-mail" href="mailto:takushokudaidennkijidousha@gmail.com">Eメール</a>
       <div class="tk-contact-sns">
-        <a href="https://www.instagram.com/takudai_ev/?locale=ja_JP" target="_blank" rel="noopener" aria-label="Instagram（新しいタブで開く）"><img loading="lazy" alt="Instagram" src="https://image.jimcdn.com/app/cms/image/transf/dimension=512x512:format=png/path/s526a7478a3a00671/image/ie05babe034ac5fba/version/1766837981/image.png"></a>
-        <a href="https://x.com/takudai_ev" target="_blank" rel="noopener" aria-label="X（新しいタブで開く）"><img loading="lazy" alt="X" src="https://image.jimcdn.com/app/cms/image/transf/dimension=512x512:format=png/path/s526a7478a3a00671/image/i9713588295e7af31/version/1771049063/image.png"></a>
-        <a href="https://lin.ee/PRW5jYj" target="_blank" rel="noopener" aria-label="公式LINE（新しいタブで開く）"><img loading="lazy" alt="LINE" src="https://image.jimcdn.com/app/cms/image/transf/dimension=512x512:format=png/path/s526a7478a3a00671/image/ibd212acac6884a45/version/1771049447/image.png"></a>
+        <a href="https://www.instagram.com/takudai_ev/?locale=ja_JP" target="_blank" rel="noopener" aria-label="Instagram（新しいタブで開く）"><img loading="lazy" alt="Instagram" src="https://takuden-formula.github.io/website/assets/jimdo/ie05babe034ac5fba.png"></a>
+        <a href="https://x.com/takudai_ev" target="_blank" rel="noopener" aria-label="X（新しいタブで開く）"><img loading="lazy" alt="X" src="https://takuden-formula.github.io/website/assets/jimdo/i9713588295e7af31.png"></a>
+        <a href="https://lin.ee/PRW5jYj" target="_blank" rel="noopener" aria-label="公式LINE（新しいタブで開く）"><img loading="lazy" alt="LINE" src="https://takuden-formula.github.io/website/assets/jimdo/ibd212acac6884a45.png"></a>
       </div>
     </div>
   </section>

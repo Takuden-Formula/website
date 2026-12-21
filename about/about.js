@@ -68,7 +68,7 @@
     '<section class="a-sec"><div class="a-wrap"><div class="a-cta a-reveal">' +
       '<h3 class="a-display">部員を募集しています</h3>' +
       '<p>学部・学年・経験は問いません。見学はいつでも歓迎です。</p>' +
-      '<div class="a-btns"><a class="a-btn" href="https://takuden.jimdofree.com/join-us/">Join Us<span aria-hidden="true"> →</span></a><a class="a-btn a-btn-ghost" href="https://takuden.jimdofree.com/sponsors/">ご支援企業の皆様<span aria-hidden="true"> →</span></a></div>' +
+      '<div class="a-btns"><a class="a-btn" href="https://takuden-formula.github.io/website/join-us/">Join Us<span aria-hidden="true"> →</span></a><a class="a-btn a-btn-ghost" href="https://takuden-formula.github.io/website/sponsors/">ご支援企業の皆様<span aria-hidden="true"> →</span></a></div>' +
     '</div></div></section>' +
     '</div>';
   }

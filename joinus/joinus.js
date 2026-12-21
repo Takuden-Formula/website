@@ -144,9 +144,9 @@
         <a class="j-btn j-btn-xl" href="mailto:takushokudaidennkijidousha@gmail.com">Eメールで相談する</a>
       </div>
       <div class="j-sns j-reveal">
-        <a href="https://www.instagram.com/takudai_ev/" target="_blank" rel="noopener" aria-label="Instagram（新しいタブ）"><img loading="lazy" alt="Instagram" src="https://image.jimcdn.com/app/cms/image/transf/dimension=512x512:format=png/path/s526a7478a3a00671/image/ie05babe034ac5fba/version/1766837981/image.png"></a>
-        <a href="https://x.com/takudai_ev" target="_blank" rel="noopener" aria-label="X（新しいタブ）" class="j-sns-x"><img loading="lazy" alt="X" src="https://image.jimcdn.com/app/cms/image/transf/dimension=512x512:format=png/path/s526a7478a3a00671/image/i9713588295e7af31/version/1771049063/image.png"></a>
-        <a href="https://lin.ee/PRW5jYj" target="_blank" rel="noopener" aria-label="公式LINE（新しいタブ）"><img loading="lazy" alt="LINE" src="https://image.jimcdn.com/app/cms/image/transf/dimension=512x512:format=png/path/s526a7478a3a00671/image/ibd212acac6884a45/version/1771049447/image.png"></a>
+        <a href="https://www.instagram.com/takudai_ev/" target="_blank" rel="noopener" aria-label="Instagram（新しいタブ）"><img loading="lazy" alt="Instagram" src="https://takuden-formula.github.io/website/assets/jimdo/ie05babe034ac5fba.png"></a>
+        <a href="https://x.com/takudai_ev" target="_blank" rel="noopener" aria-label="X（新しいタブ）" class="j-sns-x"><img loading="lazy" alt="X" src="https://takuden-formula.github.io/website/assets/jimdo/i9713588295e7af31.png"></a>
+        <a href="https://lin.ee/PRW5jYj" target="_blank" rel="noopener" aria-label="公式LINE（新しいタブ）"><img loading="lazy" alt="LINE" src="https://takuden-formula.github.io/website/assets/jimdo/ibd212acac6884a45.png"></a>
       </div>
     </div>
   </section>

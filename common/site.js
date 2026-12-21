@@ -23,7 +23,9 @@
   var inFrame = false;
   try { inFrame = window.top !== window.self; } catch (e) { inFrame = true; }
   var loggedIn = !!(window.jimdoData && window.jimdoData.cstok);
-  var isEditor = inFrame || loggedIn || (/(^|\.)jimdo\.com$/.test(host) && !/jimdofree\.com$/.test(host));
+  // 各フォルダの preview.html（確認用）は数えない
+  var isPreview = /\/preview\.html$/.test(location.pathname);
+  var isEditor = isPreview || inFrame || loggedIn || (/(^|\.)jimdo\.com$/.test(host) && !/jimdofree\.com$/.test(host));
 
   function add(attrs) {
     var s = document.createElement("script");
@@ -48,7 +50,7 @@
 
   /* ---------------- 検索エンジン向けの団体情報（トップページだけ） ---------------- */
   var path = location.pathname.replace(/index\.html$/, "");
-  var isTop = path === "/" || /\/website\/$/.test(path) || /\/jimdo-top\/(preview\.html)?$/.test(location.pathname);
+  var isTop = path === "/" || /\/website\/$/.test(path) || /\/jimdo-top\/$/.test(location.pathname);
   if (isTop && !document.getElementById("takuden-ld")) {
     var ld = {
       "@context": "https://schema.org",

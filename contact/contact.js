@@ -20,19 +20,19 @@
       <div class="c-grid">
         <div class="c-sns c-ig c-reveal">
           <a href="https://www.instagram.com/takudai_ev/?locale=ja_JP" target="_blank" rel="noopener" aria-label="Instagram（新しいタブで開く）">
-            <img loading="lazy" alt="Instagram" src="https://image.jimcdn.com/app/cms/image/transf/dimension=512x512:format=png/path/s526a7478a3a00671/image/ie05babe034ac5fba/version/1766837981/image.png">
+            <img loading="lazy" alt="Instagram" src="https://takuden-formula.github.io/website/assets/jimdo/ie05babe034ac5fba.png">
           </a>
           <span>Instagram</span>
         </div>
         <div class="c-sns c-x c-reveal">
           <a href="https://x.com/takudai_ev" target="_blank" rel="noopener" aria-label="X（新しいタブで開く）">
-            <img loading="lazy" alt="X" src="https://image.jimcdn.com/app/cms/image/transf/dimension=512x512:format=png/path/s526a7478a3a00671/image/i9713588295e7af31/version/1771049063/image.png">
+            <img loading="lazy" alt="X" src="https://takuden-formula.github.io/website/assets/jimdo/i9713588295e7af31.png">
           </a>
           <span>X</span>
         </div>
         <div class="c-sns c-line c-reveal">
           <a href="https://lin.ee/PRW5jYj" target="_blank" rel="noopener" aria-label="公式LINE（新しいタブで開く）">
-            <img loading="lazy" alt="LINE" src="https://image.jimcdn.com/app/cms/image/transf/dimension=512x512:format=png/path/s526a7478a3a00671/image/ibd212acac6884a45/version/1771049447/image.png">
+            <img loading="lazy" alt="LINE" src="https://takuden-formula.github.io/website/assets/jimdo/ibd212acac6884a45.png">
           </a>
           <span>LINE</span>
         </div>
