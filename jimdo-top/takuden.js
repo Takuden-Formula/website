@@ -40,6 +40,16 @@
     ["assets/jimdo/i89b009d85d7d19c2.png", "デンソー様の本社を見学する部員", "企業の皆様との交流", "企業の皆様から部品や機材のご提供をいただき、バッテリー安全講習会などの技術指導も受けています。"]
   ];
 
+  // 一番上で横に流れる大きな写真。1枚目は _build/build_pages.py の TOP_PHOTO と同じにする。[ファイル名, 説明, 切り抜きの縦位置]
+  var SLIDES = [
+    ["daily-frame2.jpg", "部室で車体フレームの作業をする部員", "30%"],
+    ["kart-run.jpg", "学内を走るEVカート", "50%"],
+    ["noload-test.jpg", "モーターとインバータの無負荷回転試験", "50%"],
+    ["daily-soldering.jpg", "はんだ付けを練習する新入部員", "40%"],
+    ["kart-54.jpg", "チーム#54の電気カートでの走行", "40%"],
+    ["exhibit.jpg", "紅陵祭で展示した部品とパネル", "45%"]
+  ];
+
   // トップに出す写真（全部は Gallery ページ）。[ファイル名, 説明]
   var PHOTOS = [
     ["daily-harness.jpg", "高電圧ケーブルの配線（2026年12月）"],
@@ -72,7 +82,11 @@
   }
 
   var HTML = `
-<div class="top-photo"><img src="${BASE}/photos/daily-frame2.jpg" alt="部室で車体フレームの作業をする部員" width="1600" height="1200"></div>
+<div class="top-photo" role="group" aria-label="活動の写真">
+  <div class="slides">${SLIDES.map(function (s, i) {
+    return `<img src="${BASE}/photos/${s[0]}" alt="${esc(s[1])}" width="1600" height="1200" style="object-position:50% ${s[2]}"${i ? ' loading="lazy"' : ""}>`;
+  }).join("")}</div>
+</div>
 <div class="wrap">
   <div class="top-intro">
     <div>
@@ -155,11 +169,11 @@
 
   <section id="contact">
     <h2>連絡先</h2>
-    <table class="table"><tbody>
+    <table class="table sns"><tbody>
       <tr><th scope="row">メール</th><td><a href="mailto:takushokudaidennkijidousha@gmail.com">takushokudaidennkijidousha@<wbr>gmail.com</a></td></tr>
       <tr><th scope="row">Instagram</th><td><a href="https://www.instagram.com/takudai_ev/" target="_blank" rel="noopener">@takudai_ev</a></td></tr>
       <tr><th scope="row">X</th><td><a href="https://x.com/takudai_ev" target="_blank" rel="noopener">@takudai_ev</a></td></tr>
-      <tr><th scope="row">公式LINE</th><td><a href="https://lin.ee/PRW5jYj" target="_blank" rel="noopener">友だち追加</a></td></tr>
+      <tr><th scope="row">公式LINE</th><td><a href="https://lin.ee/PRW5jYj" target="_blank" rel="noopener">友だち追加</a><img src="${BASE}/assets/jimdo/ibd212acac6884a45.png" alt="公式LINEの友だち追加用QRコード" width="512" height="512" loading="lazy"></td></tr>
     </tbody></table>
   </section>
 </div>`;

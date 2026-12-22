@@ -1,5 +1,5 @@
 /* ============================================================
-   TAKUDEN — 全ページ共通の動き（スマホのメニュー・写真の拡大・お問い合わせフォーム）
+   TAKUDEN — 全ページ共通の動き（スマホのメニュー・横に流れる写真・写真の拡大・お問い合わせフォーム）
    ============================================================ */
 (function () {
   "use strict";
@@ -13,6 +13,67 @@
       btn.setAttribute("aria-expanded", open ? "true" : "false");
       btn.textContent = open ? "閉じる" : "メニュー";
     });
+  }
+
+  // 横に流れる写真：<div class="slides"> に img を並べる。5秒ごとに次へ進み、指でもボタンでも動かせる
+  var slides = document.querySelector(".slides");
+  if (slides && slides.children.length > 1) {
+    var pics = Array.prototype.slice.call(slides.children), n = pics.length;
+    var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var playing = !still, timer = 0, at = 0;
+    // 最後から最初へも同じ向きに流れるよう、末尾に1枚目の写しを置き、流れ終わったら本物へ戻す
+    var copy = pics[0].cloneNode();
+    copy.alt = ""; copy.setAttribute("aria-hidden", "true");
+    slides.appendChild(copy);
+    var bar = document.createElement("div");
+    bar.className = "wrap slides-bar";
+    bar.innerHTML = '<p></p><button type="button">前の写真</button><button type="button">次の写真</button><button type="button"></button>';
+    slides.parentNode.appendChild(bar);
+    var text = bar.querySelector("p"), bs = bar.querySelectorAll("button");
+    var jump = function (i) { slides.scrollTo({ left: i * slides.clientWidth, behavior: "instant" }); };
+    var label = function () { text.textContent = pics[at % n].alt + "（" + (at % n + 1) + "/" + n + "）"; };
+    var move = function (d) {
+      if (d > 0 && at === n) { at = 0; jump(0); }
+      if (d < 0 && at === 0) { at = n; jump(n); }
+      at += d;
+      // 前後の写真を先に読み込んでおく
+      [at - 1, at, at + 1].forEach(function (i) { pics[(i + n) % n].loading = "eager"; });
+      slides.scrollTo({ left: at * slides.clientWidth, behavior: still ? "instant" : "smooth" });
+      label();
+    };
+    var restart = function () {
+      clearInterval(timer);
+      if (playing) timer = setInterval(function () { if (!document.hidden && !document.querySelector("dialog[open]")) move(1); }, 5000);
+      bs[2].textContent = playing ? "止める" : "自動で流す";
+    };
+    bs[0].addEventListener("click", function () { move(-1); restart(); });
+    bs[1].addEventListener("click", function () { move(1); restart(); });
+    bs[2].addEventListener("click", function () { playing = !playing; restart(); });
+    // 動きが止まったところで、今の写真を数え直す（指やトラックパッドで動かしたときも合う）。指が触れている間は待つ
+    var settle = 0, touching = false, width = slides.clientWidth;
+    var recount = function () {
+      clearTimeout(settle);
+      settle = setTimeout(function () {
+        if (touching) return;
+        at = Math.round(slides.scrollLeft / slides.clientWidth);
+        if (at === n) { at = 0; jump(0); }
+        label();
+      }, 150);
+    };
+    slides.addEventListener("scroll", recount, { passive: true });
+    slides.addEventListener("touchstart", function () { touching = true; clearInterval(timer); }, { passive: true });
+    ["touchend", "touchcancel"].forEach(function (ev) {
+      slides.addEventListener(ev, function () { touching = false; recount(); restart(); }, { passive: true });
+    });
+    slides.addEventListener("wheel", function (e) { if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) restart(); }, { passive: true });
+    slides.addEventListener("keydown", restart);
+    // スマホはアドレスバーの出入りでも resize が起きるので、幅が変わったときだけ合わせる
+    window.addEventListener("resize", function () {
+      if (slides.clientWidth === width) return;
+      width = slides.clientWidth; jump(at);
+    });
+    pics[1].loading = "eager";
+    label(); restart();
   }
 
   // 写真の拡大表示：<a href="画像" data-cap="説明"> を押すと開く（dialog が使えないブラウザは画像をそのまま開く）

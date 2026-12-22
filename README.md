@@ -9,7 +9,7 @@
 
 - 各ページの `index.html` と `sitemap.xml`・`404.html` は **`python _build/build_pages.py` で作る**。手で直さない。ヘッダー・メニュー・フッター・ページ名・説明文・お問い合わせ欄・プライバシーポリシーは build_pages.py の中にある
 - **見た目は `common/layout.css` にまとめる**。色は先頭の `:root`（チームカラー `#e0640f`、文字・ボタン用の濃いオレンジ `#b84a00`）
-- 共通の動き（スマホのメニュー・写真の拡大・お問い合わせフォーム）は `common/layout.js`。写真は `<a href="画像" data-cap="説明">` で囲むと拡大表示になる。フォームはサーバーを使わず、見た人のメールソフトを開く（mailto）
+- 共通の動き（スマホのメニュー・横に流れる写真・写真の拡大・お問い合わせフォーム）は `common/layout.js`。写真は `<a href="画像" data-cap="説明">` で囲むと拡大表示になる。フォームはサーバーを使わず、見た人のメールソフトを開く（mailto）
 - ページの中身は各フォルダの JS（`about/about.js` など）が `#xxx-root` に描く。JS の中に CSS は書かない（`calendar/calendar.js` だけ例外）
 - **JS・CSS を直したら `python _build/build_pages.py` を実行し、できた HTML も一緒に commit する**（`?v=` の番号が変わり、見る人のブラウザに古いファイルが残らない）
 - 書き方の決まり：日本語の見出しだけにする（英語の小見出し・通し番号・斜体を付けない）、角丸カード・影・スクロールで出る演出を使わない、項目と内容は表にする、宣伝調の文を書かない
@@ -23,6 +23,7 @@
 |------|------|
 | お知らせを足す | `jimdo-top/takuden.js` の `NEWS` の先頭 |
 | 今後の予定を直す | `jimdo-top/takuden.js` の `PLANS` |
+| トップの流れる写真を替える | `takuden.js` の `SLIDES`。1枚目を替えたら `_build/build_pages.py` の `TOP_PHOTO` も同じにする |
 | 写真を足す | `photos/` に置き、`gallery/gallery.js` の `NEW` の先頭（トップにも出すなら `takuden.js` の `PHOTOS`） |
 | 報告書の新しい号 | `report/files/` に PDF と表紙、`report/report.js` の `REPORTS` の先頭、`takuden.js` の `LATEST_REPORT`、`sponsors.js` の見本リンク |
 | 支援企業を足す | `sponsors/sponsors.js` の `SPONSORS` と `takuden.js` の `LOGOS`（50音順）、ロゴは `sponsors/logos/` |
