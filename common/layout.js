@@ -44,9 +44,21 @@
     slides.appendChild(copy);
     var bar = document.createElement("div");
     bar.className = "wrap slides-bar";
-    bar.innerHTML = '<p></p><button type="button">前の写真</button><button type="button">次の写真</button><button type="button"></button>';
+    // ボタンは音楽プレーヤーと同じ記号（前へ・一時停止／再生・次へ）。読み上げ用の名前は setIcon で付ける
+    bar.innerHTML = '<p></p><button type="button"></button><button type="button"></button><button type="button"></button>';
     slides.parentNode.appendChild(bar);
     var text = bar.querySelector("p"), bs = bar.querySelectorAll("button");
+    var ICON = {
+      prev: "M6 5h2.5v14H6zM19 5v14L9.5 12z", next: "M15.5 5H18v14h-2.5zM5 5v14l9.5-7z",
+      stop: "M7 5h3.5v14H7zM13.5 5H17v14h-3.5z", play: "M7 4.5v15L19.5 12z"
+    };
+    var setIcon = function (b, icon, name) {
+      b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + ICON[icon] + '"/></svg>';
+      b.setAttribute("aria-label", name);
+      b.title = name;
+    };
+    setIcon(bs[0], "prev", "前の写真");
+    setIcon(bs[2], "next", "次の写真");
     var jump = function (i) { slides.scrollTo({ left: i * slides.clientWidth, behavior: "instant" }); };
     var label = function () { text.textContent = pics[at % n].alt + "（" + (at % n + 1) + "/" + n + "）"; };
     var move = function (d) {
@@ -61,11 +73,11 @@
     var restart = function () {
       clearInterval(timer);
       if (playing) timer = setInterval(function () { if (!document.hidden && !document.querySelector("dialog[open]")) move(1); }, 5000);
-      bs[2].textContent = playing ? "止める" : "自動で流す";
+      setIcon(bs[1], playing ? "stop" : "play", playing ? "止める" : "自動で流す");
     };
     bs[0].addEventListener("click", function () { move(-1); restart(); });
-    bs[1].addEventListener("click", function () { move(1); restart(); });
-    bs[2].addEventListener("click", function () { playing = !playing; restart(); });
+    bs[1].addEventListener("click", function () { playing = !playing; restart(); });
+    bs[2].addEventListener("click", function () { move(1); restart(); });
     // 動きが止まったところで、今の写真を数え直す（指やトラックパッドで動かしたときも合う）。指が触れている間は待つ
     var settle = 0, touching = false, width = slides.clientWidth;
     var recount = function () {

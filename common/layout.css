@@ -96,9 +96,10 @@ html:has(dialog[open]) { overflow: hidden; }
 .top-photo .slides { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .top-photo .slides::-webkit-scrollbar { display: none; }
 .top-photo img { flex: 0 0 100%; width: 100%; height: min(58vh, 560px); object-fit: cover; scroll-snap-align: start; scroll-snap-stop: always; background: #eee; }
-.slides-bar { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-size: 14px; }
+.slides-bar { display: flex; align-items: center; min-height: 45px; gap: 8px; margin-top: 10px; font-size: 14px; }
 .slides-bar p { flex: 1; line-height: 1.6; color: var(--sub); }
-.slides-bar button { flex: none; font: inherit; padding: 5px 12px; background: #fff; color: var(--ink); border: 1px solid #888; cursor: pointer; }
+.slides-bar button { flex: none; display: flex; align-items: center; justify-content: center; width: 44px; height: 40px; padding: 0; background: #fff; color: var(--ink); border: 1px solid #888; cursor: pointer; }
+.slides-bar svg { width: 22px; height: 22px; fill: currentColor; }
 .slides-bar button:hover { background: #f1f1ee; }
 .top-intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 20px 56px; margin-top: 40px; align-items: start; }
 .top-intro h1 { font-size: 36px; }
@@ -232,8 +233,6 @@ html:has(dialog[open]) { overflow: hidden; }
   .sns .face { height: 120px; }
   .sns .face img { width: 100px; height: 100px; padding: 14px; }
   .sns .line .face { height: 190px; }
-  .slides-bar { flex-wrap: wrap; }
-  .slides-bar p { flex-basis: 100%; }
   .viewer-bar { flex-wrap: wrap; }
   .viewer-bar p { flex-basis: 100%; }
 }
