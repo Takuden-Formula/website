@@ -68,7 +68,7 @@ PAGES = [
   <p class="lead">見学・入部のご相談、取材やご支援のお問い合わせは、SNS・メール・下のフォームのどれからでもお送りください。</p>
 </div>
 <section>
-  <h2>SNS・メール</h2>
+  <h2>メール・公式SNS</h2>
   {root_js("contact", "contact/contact.js")}
 </section>
 <section>

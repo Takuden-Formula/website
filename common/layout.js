@@ -1,8 +1,25 @@
 /* ============================================================
-   TAKUDEN — 全ページ共通の動き（スマホのメニュー・横に流れる写真・写真の拡大・お問い合わせフォーム）
+   TAKUDEN — 全ページ共通の動き（公式SNS の枠・スマホのメニュー・横に流れる写真・写真の拡大・お問い合わせフォーム）
    ============================================================ */
 (function () {
   "use strict";
+
+  // 公式SNS の枠：<ul data-sns></ul> と書いた場所に並べる。アカウントを変えるときはここだけ直す
+  // [種類（色分け）, URL, 名前, 帯の文字, 右上のロゴ（無ければ ""）, 真ん中の画像, 画像の説明]
+  var BASE = document.currentScript.src.replace(/\/common\/layout\.js.*$/, "");
+  var SNS = [
+    ["instagram", "https://www.instagram.com/takudai_ev/", "Instagram", "@takudai_ev", "assets/jimdo/ie05babe034ac5fba.png", "brand/mark.png", ""],
+    ["x", "https://x.com/takudai_ev", "X", "@takudai_ev", "assets/jimdo/i9713588295e7af31.png", "brand/mark.png", ""],
+    ["line", "https://lin.ee/PRW5jYj", "公式LINE", "友だち追加", "", "assets/jimdo/ibd212acac6884a45.png", "友だち追加用QRコード"]
+  ];
+  document.querySelectorAll("[data-sns]").forEach(function (ul) {
+    ul.innerHTML = SNS.map(function (s) {
+      return '<li class="' + s[0] + '"><a href="' + s[1] + '" target="_blank" rel="noopener">' +
+        (s[4] ? '<img class="service" src="' + BASE + "/" + s[4] + '" alt="">' : "") +
+        '<span class="face"><img src="' + BASE + "/" + s[5] + '" alt="' + s[6] + '"></span>' +
+        "<b>" + s[2] + '</b><span class="band">' + s[3] + "</span></a></li>";
+    }).join("");
+  });
 
   // スマホのメニュー開閉
   var nav = document.querySelector(".site-nav");
