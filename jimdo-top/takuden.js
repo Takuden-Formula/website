@@ -135,7 +135,7 @@
         </tbody></table>
         <p class="more"><a href="${BASE}/what-s-fsaej/about-us/">チーム紹介</a>　<a href="${BASE}/what-s-fsaej/">学生フォーミュラとは</a></p>
       </div>
-      <figure><img src="${BASE}/photos/frame-cad-dark.jpg" alt="フレームのCADモデル" width="1240" height="900" loading="lazy"><figcaption class="note">設計中のフレーム（CAD）</figcaption></figure>
+      <figure><img src="${BASE}/photos/frame-cad.jpg" alt="フレームのCADモデル" width="1400" height="831" loading="lazy"><figcaption class="note">設計中のフレーム（CAD）</figcaption></figure>
     </div>
   </section>
 
