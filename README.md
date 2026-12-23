@@ -51,8 +51,14 @@
 | `common/site.js` | **全ページ共通**（アクセス解析・検索エンジン向けの団体情報 JSON-LD）。build_pages.py が全ページの最後に入れる。GA4 の測定 ID は `GA_ID` に設定済み。localhost と preview.html では何も送らない |
 | `viewer/` | **3Dビューアー**（今はどのページからもリンクしていない。2027 車両フレーム V4＋足回り、`frame-v4.glb` Draco 圧縮 約0.5MB） |
 | `brand/` | **チームロゴ**（2026-10-16 制定）。`logo.png`（白地用）・`logo-white.png`（黒地用）・`mark*.png`（記号のみ）。元データは Teams `05_広報/ロゴ/チームロゴ.jpg` から背景を透過して作成 |
-| `photos/` | トップ・活動写真・部員募集の写真（長辺1600px）。元は Teams `05_広報/写真/2026/`。顔が分かる写真・資料や画面の文字が読める写真は使わない |
+| `photos/` | トップ・活動写真・部員募集の写真（長辺1600px）。元は Teams `05_広報/写真/2026/`。顔が分かる写真・資料や画面の文字が読める写真は使わない。`fsaej2025-group.jpg` は例外（下の「自動車技術会の写真」） |
 | `report/files/` | 報告書PDF `report-NN.pdf` と表紙サムネ `cover-NN.jpg`（1ページ目・幅640px） |
+
+## 自動車技術会の写真
+
+- 集合写真 `photos/fsaej2025-group.jpg`  は自動車技術会のもの。「学生フォーミュラとは」のページで使う
+- 大会ロゴと集合写真をチームのサイト・SNS で使うときは、[ロゴ等使用許諾申請](https://www.jsae.or.jp/enquete/logo/)が必要（2025年の集合写真は申請済み、2026-12-23 塩山）（[案内](https://www.jsae.or.jp/formula/past-result/)）。写真の年を替えるときも確認する
+- 集合写真には「(C) 2025 自動車技術会」と必ず書く（[案内](https://www.jsae.or.jp/formula/press-media/2025photo/group_photo/)）。画像の右下の表記も切り落とさない
 
 ## 3Dビューアーのモデルを差し替えるとき
 

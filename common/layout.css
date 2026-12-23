@@ -83,6 +83,10 @@ h2 + .table, h2 + div > .table, h2 + .cols-2 > div > .table { margin-top: -12px;
 .photos a { display: block; }
 .photos a:hover img { opacity: .88; }
 .photos figcaption { margin-top: 6px; font-size: 14px; line-height: 1.6; color: var(--sub); }
+.wide-photo { margin-top: 32px; }
+.wide-photo .nowrap { white-space: nowrap; }
+.wide-photo img { width: 100%; height: auto; }
+.wide-photo figcaption { margin-top: 8px; font-size: 14px; line-height: 1.6; color: var(--sub); }
 html:has(dialog[open]) { overflow: hidden; }
 .viewer { width: min(1200px, 94vw); max-width: none; max-height: 96vh; margin: auto; padding: 0; border: 0; background: #111; color: #fff; }
 .viewer::backdrop { background: rgba(0, 0, 0, .8); }

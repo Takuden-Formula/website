@@ -6,6 +6,7 @@
    ============================================================ */
 (function () {
   "use strict";
+  var BASE = document.currentScript.src.replace(/\/fsaej\/fsaej\.js.*$/, "");
 
   // [種目, 内容, 点数]
   var STATIC = [
@@ -34,6 +35,12 @@
     <h1>学生フォーミュラとは</h1>
     <p class="lead">学生フォーミュラ日本大会（FSAEJ）は、公益社団法人自動車技術会が主催する大会です。学生が仮想の自動車メーカーの開発チームとなって小型のレーシングカーを企画・設計・製作し、走行性能だけでなく、設計の考え方・コスト・企画の説明も含めて審査を受けます。</p>
   </div>
+
+  <!-- 自動車技術会の集合写真。切り抜かず、「(C) 2025 自動車技術会」の表記を必ず付ける（README「自動車技術会の写真」） -->
+  <figure class="wide-photo">
+    <img src="${BASE}/photos/fsaej2025-group.jpg" alt="学生フォーミュラ日本大会2025の集合写真。会場に並んだ各校の車両と、その後ろに集まった参加者" width="1600" height="1066">
+    <figcaption>学生フォーミュラ日本大会2025の集合写真　<span class="nowrap">(C) 2025 自動車技術会</span></figcaption>
+  </figure>
 
   <section>
     <h2>2027年の大会</h2>
