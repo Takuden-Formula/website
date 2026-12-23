@@ -71,8 +71,10 @@
     ["ZONe", "zone.jpg", "https://zone-energy.jp/"],
     ["ダッソー・システムズ株式会社", "solidworks.png", "https://www.3ds.com/ja/"],
     ["株式会社デンソー", "denso.png", "https://www.denso.com/jp/ja/"],
+    ["東栄株式会社", "toei.png", "https://labinox.co.jp/"],
     ["トヨタ自動車株式会社", "toyota.png", "https://global.toyota/"],
     ["Bender", "bender.png", "https://www.bender.de/en/"],
+    ["矢崎総業株式会社", "yazaki.jpg", "https://www.yazaki-group.com/"],
     ["ワイズトレーディング株式会社", "wise.jpg", "https://wise-staff.com/"]
   ];
 

@@ -118,7 +118,7 @@ html:has(dialog[open]) { overflow: hidden; }
 .news li:first-child { padding-top: 0; }
 .news time { color: var(--sub); font-variant-numeric: tabular-nums; }
 .logos { overflow: hidden; }
-.logos-track { display: flex; width: max-content; animation: logos 45s linear infinite; }
+.logos-track { display: flex; width: max-content; animation: logos 54s linear infinite; }
 .logos:hover .logos-track, .logos:focus-within .logos-track, .logos.stopped .logos-track { animation-play-state: paused; }
 @keyframes logos { to { transform: translateX(-50%); } }
 .logos ul { display: flex; flex: none; margin: 0; padding: 0; list-style: none; }
