@@ -14,7 +14,7 @@
 - **JS・CSS を直したら `python _build/build_pages.py` を実行し、できた HTML も一緒に commit する**（`?v=` の番号が変わり、見る人のブラウザに古いファイルが残らない）
 - 書き方の決まり：日本語の見出しだけにする（英語の小見出し・通し番号・斜体を付けない）、角丸カード・影・スクロールで出る演出を使わない、項目と内容は表にする、宣伝調の文を書かない
 - 以前の画像は `assets/jimdo/` にある（`hero-01〜09.jpg` は今は使っていない）
-- 見学申し込み：Google フォーム「見学申し込みフォーム（公式サイト用）」（サークルの Google アカウント）。回答が来るとサークルの Gmail に通知。URL は `joinus/joinus.js` の `FORM` と `_build/build_pages.py`（お問い合わせ）の2か所
+- 見学申し込み：Google フォーム「見学申し込みフォーム（公式サイト用）」（サークルの Google アカウント）。回答が来るとサークルの Gmail に通知。URL は `joinus/joinus.js` の `FORM`・`jimdo-top/takuden.js` の `FORM`・`_build/build_pages.py`（お問い合わせ）の3か所
 - Search Console（サークルの Google アカウント）：プロパティ `https://takuden-formula.github.io/website/`。確認タグは `assets/verify.txt`（build_pages.py がトップに入れる。消さない）。旧 `https://takuden.jimdofree.com/` のプロパティも残してある
 - 各フォルダの `preview.html` はその部分だけの確認用（noindex・アクセス解析なし）
 

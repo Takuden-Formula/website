@@ -114,6 +114,16 @@ html:has(dialog[open]) { overflow: hidden; }
 .top-intro .en { margin-top: 4px; color: var(--sub); }
 .top-intro .text { font-size: 17px; line-height: 1.9; }
 .count { margin-top: 14px; font-weight: 700; }
+/* トップの案内：見学（入部を考えている方）を大きく、企業の皆様への案内をその横に */
+.guide { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 32px 56px; margin-top: 36px; align-items: start; }
+.visit { padding-top: 20px; border-top: 3px solid var(--orange); }
+.visit h2 { margin: 0 0 8px; padding: 0; border: 0; font-size: 26px; }
+.visit .btns { margin-top: 18px; }
+.visit .btn { padding: 14px 24px; }
+.visit .btn-main { padding: 14px 40px; font-size: 19px; line-height: 1.42; }
+.corp { padding-top: 22px; border-top: 1px solid var(--ink); }
+.corp h2 { margin: 0 0 8px; padding: 0; border: 0; font-size: 20px; }
+.corp .links { display: flex; flex-wrap: wrap; gap: 6px 24px; margin-top: 12px; font-weight: 700; }
 .news li { display: grid; grid-template-columns: 15em minmax(0, 1fr); gap: 4px 20px; padding: 18px 0; border-bottom: 1px solid var(--line); }
 .news li:first-child { padding-top: 0; }
 .news time { color: var(--sub); font-variant-numeric: tabular-nums; }
@@ -212,7 +222,7 @@ html:has(dialog[open]) { overflow: hidden; }
 }
 @media (max-width: 860px) {
   .cols-3, .photos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .top-intro { grid-template-columns: 1fr; }
+  .top-intro, .guide { grid-template-columns: 1fr; }
   .reports.wide > li { grid-template-columns: 1fr; gap: 16px; }
   .site-footer .wrap > div { grid-template-columns: 1fr; }
 }

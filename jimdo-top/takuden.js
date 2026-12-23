@@ -24,6 +24,9 @@
     ["2026-10-26", "2026年10月26日", "モーターの無負荷回転試験に成功", "車両に使うモーターとインバータに高電圧をかけ、負荷をつながない状態での回転に成功しました。停止から放電までの手順も確認しています。"]
   ];
 
+  // 見学申し込みの Google フォーム（joinus/joinus.js の FORM と同じ）
+  var FORM = "https://docs.google.com/forms/d/e/1FAIpQLSfQ1dg9RDwfw07W-tmxG_C-pPUy0jQPn0fGZfoN76AAF-VtQQ/viewform";
+
   var PLANS = [
     ["2026年12月〜", "フレームと電池箱の設計、プリチャージ回路・ディスチャージ回路の追加"],
     ["2027年1月18日〜21日", "学生フォーミュラ日本大会2027への参加申し込み"],
@@ -117,10 +120,21 @@
     <div>
       <p class="text">八王子国際キャンパスを拠点に、電気で走るフォーミュラカーを自分たちで設計・製作しているチームです。学生フォーミュラ日本大会2027（EVクラス）への初参戦を目指し、企業の皆様のご支援をいただきながら活動しています。</p>
       <p class="count">${countText()}</p>
+    </div>
+  </div>
+  <div class="guide">
+    <div class="visit">
+      <h2>見学に来ませんか</h2>
+      <p>毎週水曜・金曜の15:45〜19:25に、八王子国際キャンパスで活動しています。学部・学年・経験は問いません。「話だけ聞きたい」も歓迎です。</p>
       <div class="btns">
-        <a class="btn btn-main" href="${BASE}/join-us/">部員募集・見学</a>
-        <a class="btn" href="${BASE}/report/files/${LATEST_REPORT.file}" target="_blank" rel="noopener">最新の活動報告書（第${LATEST_REPORT.no}回・PDF）</a>
+        <a class="btn btn-main" href="${FORM}" target="_blank" rel="noopener">見学を申し込む</a>
+        <a class="btn" href="${BASE}/join-us/">部員募集のご案内</a>
       </div>
+    </div>
+    <div class="corp">
+      <h2>企業の皆様へ</h2>
+      <p>部品・材料のご提供や技術指導など、ご支援いただける企業様を募集しています。</p>
+      <p class="links"><a href="${BASE}/sponsors/#wanted">スポンサー募集のご案内</a><a href="${BASE}/report/files/${LATEST_REPORT.file}" target="_blank" rel="noopener">最新の活動報告書（第${LATEST_REPORT.no}回・PDF）</a></p>
     </div>
   </div>
 
