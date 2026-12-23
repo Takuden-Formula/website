@@ -87,6 +87,8 @@ h2 + .table, h2 + div > .table, h2 + .cols-2 > div > .table { margin-top: -12px;
 .wide-photo .nowrap { white-space: nowrap; }
 .wide-photo img { width: 100%; height: auto; }
 .wide-photo figcaption { margin-top: 8px; font-size: 14px; line-height: 1.6; color: var(--sub); }
+/* 自動車技術会のロゴ。規定: 幅15mm（約57px）以上、周囲に高さの0.2倍以上の余白、変形・色変え・重ね置き禁止 */
+.jsae-logo { display: block; width: 120px; height: auto; margin: 16px 0 8px; }
 html:has(dialog[open]) { overflow: hidden; }
 .viewer { width: min(1200px, 94vw); max-width: none; max-height: 96vh; margin: auto; padding: 0; border: 0; background: #111; color: #fff; }
 .viewer::backdrop { background: rgba(0, 0, 0, .8); }
