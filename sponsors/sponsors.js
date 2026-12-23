@@ -31,7 +31,10 @@
   </div>
   <section>
     <ul class="sponsors">${SPONSORS.map(function (sp) {
-      return '<li><div class="logo">' + (sp.logo ? '<img loading="lazy" alt="" src="' + BASE + '/sponsors/logos/' + sp.logo + '">' : '<span aria-hidden="true">' + esc(sp.name) + '</span>') + '</div>' +
+      var logo = sp.logo ? '<img loading="lazy" alt="" src="' + BASE + '/sponsors/logos/' + sp.logo + '">' : '<span aria-hidden="true">' + esc(sp.name) + '</span>';
+      // ロゴも公式サイトへのリンクにする。下の「公式サイト」と同じ行き先なので、読み上げと Tab 移動では飛ばす
+      if (sp.url) logo = '<a href="' + esc(sp.url) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' + logo + '</a>';
+      return '<li><div class="logo">' + logo + '</div>' +
         '<div><h2 class="plain">' + esc(sp.name) + '</h2><p>' + esc(sp.what) + '</p>' +
         (sp.url ? '<p><a href="' + esc(sp.url) + '" target="_blank" rel="noopener" aria-label="' + esc(sp.name) + 'の公式サイト（新しいタブ）">公式サイト</a></p>' : "") + '</div></li>';
     }).join("")}</ul>

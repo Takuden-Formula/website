@@ -138,6 +138,8 @@ html:has(dialog[open]) { overflow: hidden; }
 .sponsors li:first-child { padding-top: 0; }
 .sponsors .logo { display: flex; align-items: center; justify-content: center; height: 84px; }
 .sponsors .logo img { max-height: 76px; max-width: 200px; width: auto; object-fit: contain; }
+.sponsors .logo a { display: block; }
+.sponsors .logo a:hover img { opacity: .8; }
 .sponsors .logo span { font-size: 22px; font-weight: 700; }
 
 /* ---- 活動報告書 ---- */
