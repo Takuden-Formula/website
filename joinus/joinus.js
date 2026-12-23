@@ -48,7 +48,7 @@
   <section>
     <h2>活動の概要</h2>
     <table class="table"><tbody>
-      <tr><th scope="row">活動日</th><td>毎週水曜・金曜の4・5限</td></tr>
+      <tr><th scope="row">活動日</th><td>毎週水曜・金曜の4・5限<small>4限 15:45〜17:30、5限 17:40〜19:25</small></td></tr>
       <tr><th scope="row">部費</th><td>0円</td></tr>
       <tr><th scope="row">対象</th><td>学部・学年・経験は問いません</td></tr>
       <tr><th scope="row">入部・見学</th><td>通年で受付</td></tr>
