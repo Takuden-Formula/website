@@ -62,12 +62,18 @@
     ["kart-54.jpg", "学内でのEVカート走行（2026年）"]
   ];
 
-  // 支援企業のロゴ（50音順。くわしい内容は sponsors/sponsors.js）。[社名, ロゴのファイル名（無ければ社名を文字で出す）]
+  // 支援企業のロゴ（50音順。くわしい内容は sponsors/sponsors.js）。[社名, ロゴのファイル名（無ければ社名を文字で出す）, 公式サイト（無ければリンクなし）]
   var LOGOS = [
-    ["株式会社アイシン", "aisin.png"], ["アンシス・ジャパン株式会社", "ansys.png"], ["Olds Motors", ""],
-    ["三和電気計器株式会社", "sanwa.png"], ["ZONe", "zone.jpg"], ["ダッソー・システムズ株式会社", "solidworks.png"],
-    ["株式会社デンソー", "denso.png"], ["トヨタ自動車株式会社", "toyota.png"], ["Bender", "bender.png"],
-    ["ワイズトレーディング株式会社", "wise.jpg"]
+    ["株式会社アイシン", "aisin.png", "https://www.aisin.com/jp/"],
+    ["アンシス・ジャパン株式会社", "ansys.png", "https://ansys.synopsys.com/ja-jp"],
+    ["Olds Motors", "", ""],
+    ["三和電気計器株式会社", "sanwa.png", "https://www.sanwa-meter.co.jp/japan/index.html"],
+    ["ZONe", "zone.jpg", "https://zone-energy.jp/"],
+    ["ダッソー・システムズ株式会社", "solidworks.png", "https://www.3ds.com/ja/"],
+    ["株式会社デンソー", "denso.png", "https://www.denso.com/jp/ja/"],
+    ["トヨタ自動車株式会社", "toyota.png", "https://global.toyota/"],
+    ["Bender", "bender.png", "https://www.bender.de/en/"],
+    ["ワイズトレーディング株式会社", "wise.jpg", "https://wise-staff.com/"]
   ];
 
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
@@ -75,7 +81,9 @@
   // 横に流れるロゴの列。切れ目なく流すため、同じ列を2つ並べる（2つ目は読み上げない）
   function logoList(attr) {
     return "<ul" + attr + ">" + LOGOS.map(function (l) {
-      return "<li>" + (l[1] ? '<img src="' + BASE + '/sponsors/logos/' + l[1] + '" alt="' + esc(l[0]) + '">' : "<span>" + esc(l[0]) + "</span>") + "</li>";
+      var logo = l[1] ? '<img src="' + BASE + '/sponsors/logos/' + l[1] + '" alt="' + esc(l[0]) + '">' : "<span>" + esc(l[0]) + "</span>";
+      if (l[2]) logo = '<a href="' + esc(l[2]) + '" target="_blank" rel="noopener" aria-label="' + esc(l[0]) + 'の公式サイト（新しいタブ）"' + (attr ? ' tabindex="-1"' : "") + ">" + logo + "</a>";
+      return "<li>" + logo + "</li>";
     }).join("") + "</ul>";
   }
 

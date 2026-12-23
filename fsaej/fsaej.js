@@ -48,7 +48,7 @@
       <tr><th scope="row">大会名</th><td>学生フォーミュラ日本大会2027（第25回）</td></tr>
       <tr><th scope="row">会期</th><td>2027年8月23日（月）〜28日（土）</td></tr>
       <tr><th scope="row">会場</th><td>Aichi Sky Expo（愛知県国際展示場）</td></tr>
-      <tr><th scope="row">主催</th><td>公益社団法人自動車技術会<img class="jsae-logo" src="${BASE}/brand/jsae-logo.png" alt="自動車技術会（JSAE）のロゴ" width="480" height="195" loading="lazy"></td></tr>
+      <tr><th scope="row">主催</th><td>公益社団法人自動車技術会<a class="jsae-link" href="https://www.jsae.or.jp/" target="_blank" rel="noopener" aria-label="自動車技術会の公式サイト（新しいタブ）"><img class="jsae-logo" src="${BASE}/brand/jsae-logo.png" alt="自動車技術会（JSAE）のロゴ" width="480" height="195" loading="lazy"></a></td></tr>
       <tr><th scope="row">規則</th><td>大会規則・ローカルルールの第1版は2026年12月に公開されました。車両の技術規則は、Formula SAE Rules（2027年版は2026年9月公開）に日本大会のローカルルールを加えたものです。</td></tr>
     </tbody></table>
     <p class="more"><a href="https://www.jsae.or.jp/formula/" target="_blank" rel="noopener">大会公式サイト（自動車技術会）</a></p>

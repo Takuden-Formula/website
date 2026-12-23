@@ -89,6 +89,8 @@ h2 + .table, h2 + div > .table, h2 + .cols-2 > div > .table { margin-top: -12px;
 .wide-photo figcaption { margin-top: 8px; font-size: 14px; line-height: 1.6; color: var(--sub); }
 /* 自動車技術会のロゴ。規定: 幅15mm（約57px）以上、周囲に高さの0.2倍以上の余白、変形・色変え・重ね置き禁止 */
 .jsae-logo { display: block; width: 120px; height: auto; margin: 16px 0 8px; }
+.jsae-link { display: block; width: max-content; }
+.jsae-link:hover img { opacity: .8; }
 html:has(dialog[open]) { overflow: hidden; }
 .viewer { width: min(1200px, 94vw); max-width: none; max-height: 96vh; margin: auto; padding: 0; border: 0; background: #111; color: #fff; }
 .viewer::backdrop { background: rgba(0, 0, 0, .8); }
@@ -117,11 +119,13 @@ html:has(dialog[open]) { overflow: hidden; }
 .news time { color: var(--sub); font-variant-numeric: tabular-nums; }
 .logos { overflow: hidden; }
 .logos-track { display: flex; width: max-content; animation: logos 45s linear infinite; }
-.logos:hover .logos-track, .logos.stopped .logos-track { animation-play-state: paused; }
+.logos:hover .logos-track, .logos:focus-within .logos-track, .logos.stopped .logos-track { animation-play-state: paused; }
 @keyframes logos { to { transform: translateX(-50%); } }
 .logos ul { display: flex; flex: none; margin: 0; padding: 0; list-style: none; }
 .logos li { display: flex; flex: none; align-items: center; justify-content: center; width: 224px; height: 92px; padding: 0 28px; }
 .logos img { max-height: 56px; max-width: 100%; width: auto; object-fit: contain; }
+.logos a { display: block; }
+.logos a:hover img { opacity: .8; }
 .logos-more { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; }
 .logos-more button { font: inherit; font-size: 14px; padding: 5px 12px; background: #fff; color: var(--ink); border: 1px solid #888; cursor: pointer; }
 .logos-more button:hover { background: #f1f1ee; }
