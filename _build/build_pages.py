@@ -65,7 +65,7 @@ PAGES = [
          body=f'''<div class="wrap">
 <div class="page-head">
   <h1>お問い合わせ</h1>
-  <p class="lead">見学・入部のご相談、取材やご支援のお問い合わせは、SNS・メール・下のフォームのどれからでもお送りください。</p>
+  <p class="lead">見学・入部のご相談、取材やご支援のお問い合わせは、SNS・メール・下のフォームのどれからでもお送りください。見学は<a href="https://docs.google.com/forms/d/e/1FAIpQLSfQ1dg9RDwfw07W-tmxG_C-pPUy0jQPn0fGZfoN76AAF-VtQQ/viewform" target="_blank" rel="noopener">見学申し込みフォーム</a>からも申し込めます。</p>
 </div>
 <section>
   <h2>メール・公式SNS</h2>
@@ -100,6 +100,7 @@ PAGES = [
 <p>拓殖大学電気自動車同好会（以下「当会」）は、このホームページ（以下「本サイト」）で取り扱う個人情報を、次のとおり大切に扱います。</p>
 <h2>1. お問い合わせでいただく情報</h2>
 <p>お問い合わせの際にお知らせいただいたお名前・メールアドレス・お問い合わせ内容は、お問い合わせへの回答とその後のご連絡にのみ使い、対応が終わって必要がなくなったものは削除します。法令に基づく場合を除き、ご本人の同意なく第三者に渡すことはありません。</p>
+<p>見学の申し込みには Google LLC の「Google フォーム」を使っています。入力いただいたお名前・メールアドレス・ご所属・希望日などは、見学のご連絡にのみ使い、上と同じように扱います。</p>
 <h2>2. アクセス解析ツールについて</h2>
 <p>本サイトでは、Google LLC のアクセス解析ツール「Google アナリティクス」を使っています。Google アナリティクスはデータを集めるために Cookie を使います。集めるデータに、お名前など個人を特定する情報は含みません。</p>
 <p>この機能は、お使いのブラウザの設定で Cookie を無効にするか、<a href="https://tools.google.com/dlpage/gaoptout?hl=ja" target="_blank" rel="noopener">Google アナリティクス オプトアウト アドオン</a>を使うことで拒否できます。詳しくは <a href="https://marketingplatform.google.com/about/analytics/terms/jp/" target="_blank" rel="noopener">Google アナリティクス利用規約</a> と <a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Google のポリシーと規約</a> をご覧ください。</p>
@@ -109,7 +110,7 @@ PAGES = [
 <p>このポリシーについてのお問い合わせは、<a href="mailto:{MAIL}">{MAIL}</a> までお送りください。</p>
 <h2>5. 改定</h2>
 <p>このポリシーは、必要に応じて予告なく改定することがあります。改定後の内容は本サイトに掲載したときから効力を持ちます。</p>
-<p>制定：2026年12月22日</p>
+<p>制定：2026年12月22日　改定：2026年12月23日</p>
 </div>
 </div>'''),
 ]

@@ -32,6 +32,9 @@
     ["ryoryo-logo.jpg", "紅陵祭2026の教室展示"]
   ];
 
+  // 見学申し込みの Google フォーム（サークルの Google アカウントの「見学申し込みフォーム（公式サイト用）」）
+  var FORM = "https://docs.google.com/forms/d/e/1FAIpQLSfQ1dg9RDwfw07W-tmxG_C-pPUy0jQPn0fGZfoN76AAF-VtQQ/viewform";
+
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
   document.getElementById("joinus-root").innerHTML = `
@@ -39,7 +42,7 @@
   <div class="page-head">
     <h1>部員募集・見学</h1>
     <p class="lead">拓殖大学電気自動車同好会では、電気で走るフォーミュラカーを設計から自分たちの手でつくっています。入部・見学は一年中受け付けています。「迷っているけど話は聞いてみたい」「新歓情報だけ確認したい」という方も歓迎です。</p>
-    <p class="btns"><a class="btn btn-main" href="https://lin.ee/PRW5jYj" target="_blank" rel="noopener">公式LINEで相談する</a><a class="btn" href="mailto:takushokudaidennkijidousha@gmail.com">メールで相談する</a></p>
+    <p class="btns"><a class="btn btn-main" href="${FORM}" target="_blank" rel="noopener">見学を申し込む</a><a class="btn" href="https://lin.ee/PRW5jYj" target="_blank" rel="noopener">公式LINEで相談する</a><a class="btn" href="mailto:takushokudaidennkijidousha@gmail.com">メールで相談する</a></p>
   </div>
 
   <section>
@@ -55,7 +58,7 @@
   <section id="flow">
     <h2>入部までの流れ</h2>
     <ol class="cols-3 steps">
-      <li><h3>連絡する</h3><p>公式LINE・SNS・メールのどれからでも。「話だけ聞きたい」も歓迎です。</p></li>
+      <li><h3>連絡する</h3><p>見学は<a href="${FORM}" target="_blank" rel="noopener">申し込みフォーム</a>から。公式LINE・SNS・メールでも受け付けています。「話だけ聞きたい」も歓迎です。</p></li>
       <li><h3>見学に来る</h3><p>水曜・金曜の4・5限に活動しています。部室やガレージで、実際の作業を見てください。</p></li>
       <li><h3>入部する</h3><p>部費はかかりません。まずは先輩と一緒に、興味のある担当から始めます。</p></li>
     </ol>
@@ -103,6 +106,7 @@
   <section id="contact">
     <h2>見学・入部の連絡先</h2>
     <table class="table"><tbody>
+      <tr><th scope="row">見学の申し込み</th><td><a href="${FORM}" target="_blank" rel="noopener">見学申し込みフォーム（Google フォーム）</a><small>大学生の方は、大学のメールアドレスを入力してください。</small></td></tr>
       <tr><th scope="row">メール</th><td><a href="mailto:takushokudaidennkijidousha@gmail.com">takushokudaidennkijidousha@<wbr>gmail.com</a></td></tr>
     </tbody></table>
   </section>
